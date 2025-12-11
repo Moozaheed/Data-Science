@@ -1,0 +1,17 @@
+house_id,n_heads,has_child,head_ages,rule
+10_Atholl Lane,2,True,"[31, 75]",multiple_heads
+11_Atholl Lane,2,False,"[26, 30]",multiple_heads
+1_Atholl Lane,2,False,"[19, 68]",multiple_heads
+2_Atholl Lane,2,False,"[62, 55]",multiple_heads
+3_Atholl Lane,2,False,"[31, 77]",multiple_heads
+4_Atholl Lane,2,False,"[69, 84]",multiple_heads
+5_Atholl Lane,2,False,"[76, 82]",multiple_heads
+6_Atholl Lane,2,True,"[50, 84]",multiple_heads
+7_Atholl Lane,2,False,"[101, 26]",multiple_heads
+8_Atholl Lane,2,False,"[25, 51]",multiple_heads
+9_Atholl Lane,2,False,"[58, 50]",multiple_heads
+21_Smith Close,1,False,[3],head_under_18
+24_Gold Knolls,1,False,[0],head_under_18
+27_Taylor Well,1,True,[17],head_under_18
+54_Ambrosia Drive,1,False,[0],head_under_18
+88_Edwards Crescent,1,False,[3],head_under_18

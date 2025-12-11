@@ -1,0 +1,843 @@
+house_number,street,first_name,surname,age,relationship_to_head,marital_status,gender,occupation,infirmity,religion,house_id,rule
+26,Atholl Lane,Francesca,Carter,5,child,married,female,Student,,Christian,26_Atholl Lane,married_but_age_lt_18
+104,Green Road,Dominic,Jones,4,child,married,male,Child,,No Religion,104_Green Road,married_but_age_lt_18
+161,Green Road,Jade,Murphy,15,child,married,female,Student,,No Religion,161_Green Road,married_but_age_lt_18
+11,White Lodge,Amelia,Wall,3,Granddaughter,married,female,Child,,,11_White Lodge,married_but_age_lt_18
+12,Alba Drive,Guy,Ingram,17,child,married,male,Student,,Christian,12_Alba Drive,married_but_age_lt_18
+31,Silver Lane,Karl,Cox,5,child,married,male,Student,,No Religion,31_Silver Lane,married_but_age_lt_18
+12,Bates Street,Bruce,Conway,2,child,married,male,Child,,Christian,12_Bates Street,married_but_age_lt_18
+53,Bates Street,Charles,Thompson,8,child,married,male,Student,,Christian,53_Bates Street,married_but_age_lt_18
+75,Bates Street,Elaine,Stevenson,11,child,married,female,Student,,No Religion,75_Bates Street,married_but_age_lt_18
+79,Bates Street,Albert,Moss,10,child,married,male,Student,,Christian,79_Bates Street,married_but_age_lt_18
+109,Bates Street,Jason,Dunn,11,Grandson,married,male,Student,,,109_Bates Street,married_but_age_lt_18
+19,Thistle Drive,Vanessa,Wilson,17,child,married,female,Student,,No Religion,19_Thistle Drive,married_but_age_lt_18
+42,Tomlinson Court,Barbara,Jones-Smith,9,child,married,female,Student,,No Religion,42_Tomlinson Court,married_but_age_lt_18
+21,Smith Close,Kerry,Coleman,3,head,married,female,Child,,,21_Smith Close,married_but_age_lt_18
+48,Belle Street,Denise,Hughes,14,child,married,female,Student,,,48_Belle Street,married_but_age_lt_18
+15,Smith Harbors,Roger,Barrett,2,child,married,male,Child,,Christian,15_Smith Harbors,married_but_age_lt_18
+30,Smith Harbors,Elaine,Parkin,12,Granddaughter,married,female,Student,,,30_Smith Harbors,married_but_age_lt_18
+33,Smith Harbors,Leslie,Saunders,0,child,married,male,Child,,Christian,33_Smith Harbors,married_but_age_lt_18
+61,Smith Harbors,Duncan,Hunt,7,child,married,male,Student,,No Religion,61_Smith Harbors,married_but_age_lt_18
+142,Smith Harbors,Rachel,Johnson,10,child,married,female,Student,,,142_Smith Harbors,married_but_age_lt_18
+27,Taylor Well,Cheryl,Spencer,17,head,married,female,Student,,,27_Taylor Well,married_but_age_lt_18
+20,Winter Street,Jill,Williams,10,child,married,female,Student,,No Religion,20_Winter Street,married_but_age_lt_18
+44,Ambrosia Drive,Samuel,Wilson,5,child,married,male,Student,,No Religion,44_Ambrosia Drive,married_but_age_lt_18
+12,Windy Drive,Adam,Johnson,15,child,married,male,Student,,Christian,12_Windy Drive,married_but_age_lt_18
+21,Newton Lock,Harriet,Archer-Manning,6,child,married,female,Student,,Muslim,21_Newton Lock,married_but_age_lt_18
+1,Wilson Chalet,Beth,Allen,15,Granddaughter,married,female,Student,,,1_Wilson Chalet,married_but_age_lt_18
+1,Poole Farm,Christine,Phillips,4,child,married,female,Child,,No Religion,1_Poole Farm,married_but_age_lt_18
+3,Thomas Roads,Sylvia,Holloway,25,child,Divorced,female,Television camera operator,,Christian,3_Thomas Roads,child_but_age_gt_18
+3,Thomas Roads,Paul,Holloway,22,child,single,male,University Student,,Christian,3_Thomas Roads,child_but_age_gt_18
+2,Iron Avenue,Lawrence,John,30,child,Divorced,male,Press photographer,,No Religion,2_Iron Avenue,child_but_age_gt_18
+10,Iron Avenue,Catherine,Gregory,27,child,single,female,Chief of Staff,,Christian,10_Iron Avenue,child_but_age_gt_18
+10,Iron Avenue,Hannah,Mills-Gregory,25,child,Divorced,female,"Engineer, materials",,No Religion,10_Iron Avenue,child_but_age_gt_18
+16,Iron Avenue,Benjamin,Lambert,34,child,Divorced,male,Statistician,,Christian,16_Iron Avenue,child_but_age_gt_18
+16,Iron Avenue,Judith,Lambert,25,child,single,female,Clothing/textile technologist,,No Religion,16_Iron Avenue,child_but_age_gt_18
+16,Iron Avenue,Diana,Lambert,22,child,Divorced,female,University Student,,No Religion,16_Iron Avenue,child_but_age_gt_18
+16,Iron Avenue,Jeffrey,Fox,21,child,single,male,University Student,,Christian,16_Iron Avenue,child_but_age_gt_18
+18,Iron Avenue,Jade,Taylor,26,child,single,female,Software engineer,,No Religion,18_Iron Avenue,child_but_age_gt_18
+18,Iron Avenue,Cheryl,Taylor,23,child,single,female,Logistics and distribution manager,,No Religion,18_Iron Avenue,child_but_age_gt_18
+18,Iron Avenue,Katherine,Taylor,22,child,single,female,University Student,,No Religion,18_Iron Avenue,child_but_age_gt_18
+19,Iron Avenue,Lynne,Stephens,34,child,single,female,Retail banker,,No Religion,19_Iron Avenue,child_but_age_gt_18
+5,Hunter Squares,Graeme,Davey-Mason,20,child,single,male,University Student,,Christian,5_Hunter Squares,child_but_age_gt_18
+4,Hove Close,Owen,Hughes,30,child,Divorced,male,Ecologist,,Christian,4_Hove Close,child_but_age_gt_18
+4,Hove Close,Janet,Hughes,26,child,single,female,Radiation protection practitioner,,Christian,4_Hove Close,child_but_age_gt_18
+4,Hove Close,Julian,Hughes,26,child,Divorced,male,Unemployed,,No Religion,4_Hove Close,child_but_age_gt_18
+4,Hove Close,Paige,Hughes,26,child,Divorced,female,Unemployed,,Christian,4_Hove Close,child_but_age_gt_18
+4,Hove Close,Joanna,Hughes,25,child,single,female,Materials engineer,,No Religion,4_Hove Close,child_but_age_gt_18
+8,Hove Close,Clare,Rowley,21,child,Widowed,female,University Student,,No Religion,8_Hove Close,child_but_age_gt_18
+11,Hove Close,Tracey,Herbert,36,child,single,female,"Doctor, general practice",,No Religion,11_Hove Close,child_but_age_gt_18
+13,Hove Close,Paul,Palmer-Pearce,19,child,single,male,University Student,,No Religion,13_Hove Close,child_but_age_gt_18
+12,Crawford Greens,Bethan,Watkins,39,child,Divorced,female,Social researcher,Blind,Christian,12_Crawford Greens,child_but_age_gt_18
+12,Crawford Greens,Leah,Watkins,35,child,single,female,Theatre manager,,Christian,12_Crawford Greens,child_but_age_gt_18
+15,Crawford Greens,Lindsey,Hill,30,child,Divorced,female,Primary school teacher,,Christian,15_Crawford Greens,child_but_age_gt_18
+1,Glasgowband Street,Glenn,Palmer,26,child,single,male,Tax inspector,,Christian,1_Glasgowband Street,child_but_age_gt_18
+1,Glasgowband Street,Sian,Palmer,24,child,Divorced,female,Administrator,,No Religion,1_Glasgowband Street,child_but_age_gt_18
+1,Glasgowband Street,Wendy,Palmer,22,child,single,female,University Student,,Christian,1_Glasgowband Street,child_but_age_gt_18
+5,Glasgowband Street,Patrick,Bennett,25,child,Divorced,male,PhD Student,,No Religion,5_Glasgowband Street,child_but_age_gt_18
+9,Glory Springs,Terence,Pollard,19,child,single,male,University Student,,No Religion,9_Glory Springs,child_but_age_gt_18
+4,Oak Crescent,Liam,O'Sullivan,23,child,single,male,"Psychologist, occupational",,Christian,4_Oak Crescent,child_but_age_gt_18
+4,Oak Crescent,Richard,O'Sullivan,20,child,single,male,University Student,,Christian,4_Oak Crescent,child_but_age_gt_18
+13,Oak Crescent,Henry,Cartwright,26,child,single,male,"Scientist, marine",,Christian,13_Oak Crescent,child_but_age_gt_18
+3,Kennedy Lock,Martin,Roberts,29,child,single,male,Wellsite geologist,,No Religion,3_Kennedy Lock,child_but_age_gt_18
+5,Kennedy Lock,Peter,Hussain,22,child,single,male,University Student,,Christian,5_Kennedy Lock,child_but_age_gt_18
+3,Watkins Oval,Douglas,Freeman,33,child,single,male,Web designer,,Christian,3_Watkins Oval,child_but_age_gt_18
+3,Watkins Oval,Shane,Freeman,32,child,single,male,Call centre manager,,Christian,3_Watkins Oval,child_but_age_gt_18
+3,Watkins Oval,Robin,Freeman,32,child,single,male,Media buyer,,Christian,3_Watkins Oval,child_but_age_gt_18
+3,Watkins Oval,Sandra,Freeman,23,child,single,female,Farm manager,,Christian,3_Watkins Oval,child_but_age_gt_18
+3,Watkins Oval,Janet,Freeman,19,child,single,female,University Student,,No Religion,3_Watkins Oval,child_but_age_gt_18
+4,Watkins Oval,Katie,Pope,38,child,single,female,"Conservation officer, nature",,No Religion,4_Watkins Oval,child_but_age_gt_18
+4,Watkins Oval,Max,Pope,35,child,single,male,Editorial assistant,,No Religion,4_Watkins Oval,child_but_age_gt_18
+4,Watkins Oval,Mathew,Pope,34,child,single,male,Translator,,No Religion,4_Watkins Oval,child_but_age_gt_18
+4,Watkins Oval,Bryan,Pope,33,child,Divorced,male,"Engineer, site",,No Religion,4_Watkins Oval,child_but_age_gt_18
+4,Watkins Oval,Sarah,Pope,28,child,single,female,"Pilot, airline",,No Religion,4_Watkins Oval,child_but_age_gt_18
+4,Watkins Oval,Carly,Pope,24,child,Widowed,female,Artist,,No Religion,4_Watkins Oval,child_but_age_gt_18
+4,Watkins Oval,Jessica,Pope,21,child,single,female,University Student,,No Religion,4_Watkins Oval,child_but_age_gt_18
+6,Watkins Oval,Keith,Ellis,27,child,single,male,Technical brewer,,No Religion,6_Watkins Oval,child_but_age_gt_18
+6,Watkins Oval,Gillian,Ellis,23,child,single,female,Further education lecturer,,No Religion,6_Watkins Oval,child_but_age_gt_18
+8,Watkins Oval,Kathryn,Bird,31,child,single,female,Estate agent,,Christian,8_Watkins Oval,child_but_age_gt_18
+8,Watkins Oval,Louise,Williams,29,child,single,female,Unemployed,,Christian,8_Watkins Oval,child_but_age_gt_18
+8,Watkins Oval,Marcus,Williams,23,child,single,male,Unemployed,,Christian,8_Watkins Oval,child_but_age_gt_18
+8,Watkins Oval,Tina,Williams,19,child,single,female,University Student,,Christian,8_Watkins Oval,child_but_age_gt_18
+7,Knight Fort,Jenna,Doherty,51,child,single,female,"Journalist, broadcasting",,No Religion,7_Knight Fort,child_but_age_gt_18
+7,Knight Fort,Margaret,Doherty,47,child,single,female,"Psychotherapist, dance movement",,Christian,7_Knight Fort,child_but_age_gt_18
+7,Knight Fort,Angela,Doherty,45,child,single,female,"Psychologist, clinical",,No Religion,7_Knight Fort,child_but_age_gt_18
+10,Knight Fort,Christian,Anderson,26,child,single,male,Transport planner,,Christian,10_Knight Fort,child_but_age_gt_18
+10,Knight Fort,Gordon,Anderson,25,child,Divorced,male,Sports therapist,,Christian,10_Knight Fort,child_but_age_gt_18
+13,Knight Fort,Derek,Taylor,42,child,Divorced,male,Geographical information systems officer,,No Religion,13_Knight Fort,child_but_age_gt_18
+14,Knight Fort,Bryan,Hanson,26,child,single,male,"Producer, radio",,No Religion,14_Knight Fort,child_but_age_gt_18
+14,Knight Fort,Dennis,Hanson,21,child,single,male,University Student,,No Religion,14_Knight Fort,child_but_age_gt_18
+15,Knight Fort,Joe,Newman,20,child,single,male,University Student,,No Religion,15_Knight Fort,child_but_age_gt_18
+18,Knight Fort,Margaret,Anderson,32,child,single,female,"Research officer, political party",,Christian,18_Knight Fort,child_but_age_gt_18
+19,Knight Fort,Nicola,Walsh,22,child,single,female,University Student,,No Religion,19_Knight Fort,child_but_age_gt_18
+13,Green Road,Ronald,Chapman,22,child,single,male,University Student,,Christian,13_Green Road,child_but_age_gt_18
+13,Green Road,Justin,Chapman,20,child,Divorced,male,University Student,,Christian,13_Green Road,child_but_age_gt_18
+17,Green Road,Kirsty,Atkinson,22,child,single,female,Ophthalmologist,,No Religion,17_Green Road,child_but_age_gt_18
+21,Green Road,Susan,Day,31,child,Divorced,female,Ranger/warden,,No Religion,21_Green Road,child_but_age_gt_18
+21,Green Road,Alexander,Adams,27,child,single,male,Broadcast journalist,,No Religion,21_Green Road,child_but_age_gt_18
+21,Green Road,Josephine,Adams,21,child,single,female,Environmental education officer,,Christian,21_Green Road,child_but_age_gt_18
+29,Green Road,Frank,Shaw,28,child,single,male,Product/process development scientist,,Christian,29_Green Road,child_but_age_gt_18
+29,Green Road,Amber,Shaw,27,child,single,female,"Buyer, industrial",,Christian,29_Green Road,child_but_age_gt_18
+39,Green Road,Hollie,Brown,33,child,single,female,Unemployed,,Christian,39_Green Road,child_but_age_gt_18
+39,Green Road,Joe,Brown,33,child,Divorced,male,Database administrator,,Christian,39_Green Road,child_but_age_gt_18
+42,Green Road,Jacob,Wood,35,child,Divorced,male,Barrister,,Christian,42_Green Road,child_but_age_gt_18
+42,Green Road,Ashley,Wood,30,child,single,male,Dealer,,Christian,42_Green Road,child_but_age_gt_18
+43,Green Road,Garry,Palmer,42,child,single,male,Chartered accountant,,No Religion,43_Green Road,child_but_age_gt_18
+43,Green Road,Harry,Palmer,39,child,Divorced,male,Energy engineer,,No Religion,43_Green Road,child_but_age_gt_18
+45,Green Road,Frank,Greenwood,38,child,single,male,Merchant navy officer,,Christian,45_Green Road,child_but_age_gt_18
+45,Green Road,Lucy,Greenwood,34,child,single,female,Print production planner,,No Religion,45_Green Road,child_but_age_gt_18
+49,Green Road,Valerie,Joyce,24,child,single,female,Unemployed,,Christian,49_Green Road,child_but_age_gt_18
+49,Green Road,Raymond,Joyce,21,child,single,male,University Student,,Christian,49_Green Road,child_but_age_gt_18
+51,Green Road,Steven,Burgess,20,child,single,male,University Student,,No Religion,51_Green Road,child_but_age_gt_18
+61,Green Road,Bethan,Iqbal,23,child,Divorced,female,"Teacher, secondary school",,Christian,61_Green Road,child_but_age_gt_18
+62,Green Road,Shannon,Jones,22,child,single,female,University Student,,Christian,62_Green Road,child_but_age_gt_18
+66,Green Road,Caroline,Stephens,39,child,single,female,Personnel officer,,No Religion,66_Green Road,child_but_age_gt_18
+66,Green Road,Norman,Sheppard-Stephens,37,child,single,male,"Teacher, music",,No Religion,66_Green Road,child_but_age_gt_18
+84,Green Road,Charles,Kelly,29,child,Divorced,male,"Engineer, maintenance (IT)",,No Religion,84_Green Road,child_but_age_gt_18
+101,Green Road,Max,Chamberlain,27,child,single,male,Systems analyst,,Christian,101_Green Road,child_but_age_gt_18
+101,Green Road,Roger,Chamberlain,23,child,single,male,"Conservator, furniture",,Christian,101_Green Road,child_but_age_gt_18
+102,Green Road,Ricky,Patel,19,child,Widowed,male,University Student,,No Religion,102_Green Road,child_but_age_gt_18
+104,Green Road,Katie,Jones,32,child,single,female,Ophthalmologist,,Christian,104_Green Road,child_but_age_gt_18
+107,Green Road,Ashleigh,Wilson,21,child,single,female,University Student,,No Religion,107_Green Road,child_but_age_gt_18
+112,Green Road,Christian,Miles,38,child,single,male,Hydrologist,,Christian,112_Green Road,child_but_age_gt_18
+112,Green Road,Sean,Miles,34,child,single,male,Psychiatric nurse,,No Religion,112_Green Road,child_but_age_gt_18
+112,Green Road,Thomas,Miles,30,child,single,male,"Programmer, systems",,No Religion,112_Green Road,child_but_age_gt_18
+117,Green Road,Michelle,Rogers,43,child,single,female,Adult guidance worker,,Christian,117_Green Road,child_but_age_gt_18
+117,Green Road,Terry,Rogers,42,child,single,male,Financial risk analyst,,No Religion,117_Green Road,child_but_age_gt_18
+117,Green Road,Linda,Rogers,39,child,single,female,Ship broker,,No Religion,117_Green Road,child_but_age_gt_18
+120,Green Road,Gregory,Vincent,30,child,single,male,Office manager,,No Religion,120_Green Road,child_but_age_gt_18
+120,Green Road,Roy,Vincent,30,child,Widowed,male,Multimedia specialist,,No Religion,120_Green Road,child_but_age_gt_18
+120,Green Road,Mitchell,Vincent,29,child,single,male,"Designer, exhibition/display",,No Religion,120_Green Road,child_but_age_gt_18
+120,Green Road,Natasha,Vincent,26,child,single,female,"Surveyor, rural practice",,No Religion,120_Green Road,child_but_age_gt_18
+131,Green Road,Julian,West,19,child,single,male,University Student,,No Religion,131_Green Road,child_but_age_gt_18
+132,Green Road,Roy,Williams,39,child,single,male,Unemployed,,No Religion,132_Green Road,child_but_age_gt_18
+133,Green Road,Rachael,Parker,43,child,single,female,Stage manager,,Christian,133_Green Road,child_but_age_gt_18
+133,Green Road,Marie,Parker,42,child,single,female,Art gallery manager,,Christian,133_Green Road,child_but_age_gt_18
+133,Green Road,Jeremy,Parker,39,child,Divorced,male,Chief Operating Officer,,Christian,133_Green Road,child_but_age_gt_18
+136,Green Road,Sharon,McDonald,23,child,Divorced,female,Orthoptist,,No Religion,136_Green Road,child_but_age_gt_18
+138,Green Road,Andrea,Fry,20,child,single,female,Water engineer,,No Religion,138_Green Road,child_but_age_gt_18
+140,Green Road,Peter,Jackson-Davies,21,child,single,male,University Student,,No Religion,140_Green Road,child_but_age_gt_18
+148,Green Road,Maurice,Andrews,45,child,single,male,"Engineer, manufacturing",,No Religion,148_Green Road,child_but_age_gt_18
+148,Green Road,Rita,Andrews,42,child,single,female,Jewellery designer,,No Religion,148_Green Road,child_but_age_gt_18
+148,Green Road,Alice,Andrews,39,child,single,female,Building surveyor,,No Religion,148_Green Road,child_but_age_gt_18
+148,Green Road,Grace,Andrews,37,child,single,female,"Scientist, product/process development",,No Religion,148_Green Road,child_but_age_gt_18
+151,Green Road,Mohamed,Pearce,24,child,single,male,Games developer,,No Religion,151_Green Road,child_but_age_gt_18
+154,Green Road,Sharon,Turner,25,child,Divorced,female,Hotel manager,,No Religion,154_Green Road,child_but_age_gt_18
+154,Green Road,Scott,Curtis-Turner,25,child,single,male,Unemployed,,No Religion,154_Green Road,child_but_age_gt_18
+156,Green Road,Jean,Thomas,22,child,Divorced,female,University Student,,Christian,156_Green Road,child_but_age_gt_18
+158,Green Road,Bernard,Butler,23,child,single,male,Risk analyst,,Christian,158_Green Road,child_but_age_gt_18
+158,Green Road,Billy,Butler,19,child,single,male,University Student,,Christian,158_Green Road,child_but_age_gt_18
+163,Green Road,Georgia,Sinclair,26,child,single,female,Medical technical officer,,Christian,163_Green Road,child_but_age_gt_18
+9,Spring Close,Leah,Jones,48,child,single,female,"Accountant, chartered management",,Christian,9_Spring Close,child_but_age_gt_18
+4,Price Camp,Frederick,Hayes,30,child,single,male,Ship broker,,No Religion,4_Price Camp,child_but_age_gt_18
+6,Price Camp,Gareth,James,21,child,single,male,University Student,,Christian,6_Price Camp,child_but_age_gt_18
+12,Sheppard Fields,Ricky,Hughes,23,child,single,male,Jewellery designer,,Christian,12_Sheppard Fields,child_but_age_gt_18
+12,Sheppard Fields,Eleanor,Hughes,21,child,single,female,University Student,,No Religion,12_Sheppard Fields,child_but_age_gt_18
+14,Sheppard Fields,Dean,Browne,32,child,single,male,Insurance broker,,Christian,14_Sheppard Fields,child_but_age_gt_18
+14,Sheppard Fields,Jennifer,Browne,24,child,single,female,Primary school teacher,,Christian,14_Sheppard Fields,child_but_age_gt_18
+18,Sheppard Fields,Shane,Lee,22,child,single,male,University Student,,No Religion,18_Sheppard Fields,child_but_age_gt_18
+18,Sheppard Fields,Leonard,Lee,22,child,single,male,Theatre manager,,No Religion,18_Sheppard Fields,child_but_age_gt_18
+21,Sheppard Fields,Glenn,Webster,36,child,Divorced,male,Energy manager,,Christian,21_Sheppard Fields,child_but_age_gt_18
+28,Sheppard Fields,Karl,Day,25,child,single,male,Museum/gallery curator,,Christian,28_Sheppard Fields,child_but_age_gt_18
+28,Sheppard Fields,Yvonne,Day,22,child,Divorced,female,"Solicitor, Scotland",,Christian,28_Sheppard Fields,child_but_age_gt_18
+33,Sheppard Fields,Georgina,Brown,20,child,single,female,University Student,,No Religion,33_Sheppard Fields,child_but_age_gt_18
+1,North Meadows,Mohammed,Field,41,child,single,male,Clinical cytogeneticist,Unhealthy,No Religion,1_North Meadows,child_but_age_gt_18
+6,Thomas Lane,Margaret,Baker,28,child,single,female,"Clinical scientist, histocompatibility and immunogenetics",,Christian,6_Thomas Lane,child_but_age_gt_18
+6,Thomas Lane,Barry,Baker,28,child,single,male,"Teacher, music",,Christian,6_Thomas Lane,child_but_age_gt_18
+6,White Lodge,Rita,Phillips,19,child,Divorced,female,University Student,,Christian,6_White Lodge,child_but_age_gt_18
+18,White Lodge,Sheila,Robinson,32,child,single,female,Publishing copy,,No Religion,18_White Lodge,child_but_age_gt_18
+18,White Lodge,Lynn,Robinson,25,child,Divorced,female,TEFL teacher,,Christian,18_White Lodge,child_but_age_gt_18
+9,Ranger Road,Valerie,Robinson,27,child,single,female,"Designer, industrial/product",,No Religion,9_Ranger Road,child_but_age_gt_18
+16,Ranger Road,Katie,Marshall,37,child,single,female,"Librarian, public",,Christian,16_Ranger Road,child_but_age_gt_18
+13,Regent Shoals,Dennis,Gregory,26,child,single,male,Artist,,Christian,13_Regent Shoals,child_but_age_gt_18
+13,Regent Shoals,Clifford,Gregory,25,child,single,male,"Education officer, community",,Christian,13_Regent Shoals,child_but_age_gt_18
+26,Regent Shoals,Mohammed,Daly,42,child,single,male,Structural engineer,,Christian,26_Regent Shoals,child_but_age_gt_18
+26,Regent Shoals,Callum,Daly,42,child,single,male,Fine artist,,No Religion,26_Regent Shoals,child_but_age_gt_18
+1,Crown Landing,Jade,Hughes,25,child,single,female,"Producer, television/film/video",,Christian,1_Crown Landing,child_but_age_gt_18
+1,Crown Landing,Chelsea,Hughes,21,child,single,female,University Student,,Christian,1_Crown Landing,child_but_age_gt_18
+14,Crown Landing,Paul,Knight,28,child,Divorced,male,Occupational psychologist,,Christian,14_Crown Landing,child_but_age_gt_18
+14,Crown Landing,Molly,Knight,27,child,Divorced,female,Educational psychologist,,No Religion,14_Crown Landing,child_but_age_gt_18
+14,Crown Landing,Douglas,Knight,23,child,Divorced,male,Unemployed,,No Religion,14_Crown Landing,child_but_age_gt_18
+14,Crown Landing,Alan,Knight,23,child,single,male,Educational psychologist,,No Religion,14_Crown Landing,child_but_age_gt_18
+18,Crown Landing,Jonathan,Long,20,child,single,male,University Student,,No Religion,18_Crown Landing,child_but_age_gt_18
+25,Crown Landing,Lorraine,Richardson,26,child,single,female,Legal executive,,No Religion,25_Crown Landing,child_but_age_gt_18
+25,Crown Landing,Bernard,Richardson,24,child,single,male,Occupational therapist,,Christian,25_Crown Landing,child_but_age_gt_18
+28,Crown Landing,Callum,Young,25,child,single,male,Advertising art director,,Christian,28_Crown Landing,child_but_age_gt_18
+28,Crown Landing,Allan,Young,22,child,single,male,Mental health nurse,,Christian,28_Crown Landing,child_but_age_gt_18
+29,Crown Landing,Justin,Smith,26,child,single,male,Arts development officer,,No Religion,29_Crown Landing,child_but_age_gt_18
+29,Crown Landing,Sally,Smith,23,child,Widowed,female,Personal assistant,,No Religion,29_Crown Landing,child_but_age_gt_18
+30,Crown Landing,Tracey,O'Sullivan,41,child,single,female,"Teacher, secondary school",,No Religion,30_Crown Landing,child_but_age_gt_18
+30,Crown Landing,Frances,O'Sullivan,37,child,single,female,Public librarian,,No Religion,30_Crown Landing,child_but_age_gt_18
+30,Crown Landing,Josh,O'Sullivan,31,child,single,male,Film/video editor,,No Religion,30_Crown Landing,child_but_age_gt_18
+30,Crown Landing,Kyle,O'Sullivan,28,child,Divorced,male,Mining engineer,,Christian,30_Crown Landing,child_but_age_gt_18
+32,Crown Landing,Tracy,Baker,30,child,single,female,Public librarian,,Christian,32_Crown Landing,child_but_age_gt_18
+32,Crown Landing,Edward,Baker,29,child,single,male,Television floor manager,,No Religion,32_Crown Landing,child_but_age_gt_18
+32,Crown Landing,Dylan,Baker,25,child,single,male,Theme park manager,,Christian,32_Crown Landing,child_but_age_gt_18
+34,Crown Landing,Donna,King,49,child,single,female,Records manager,,Christian,34_Crown Landing,child_but_age_gt_18
+34,Crown Landing,Amanda,King,45,child,single,female,Oncologist,,Christian,34_Crown Landing,child_but_age_gt_18
+37,Crown Landing,Hazel,Hill,27,child,single,female,Broadcast engineer,,No Religion,37_Crown Landing,child_but_age_gt_18
+37,Crown Landing,Bethany,Hill,23,child,Divorced,female,Furniture conservator/restorer,,Christian,37_Crown Landing,child_but_age_gt_18
+16,Silver Lane,Hazel,Anderson,33,child,single,female,Sales promotion account executive,,No Religion,16_Silver Lane,child_but_age_gt_18
+22,Silver Lane,Ellie,Morris,36,child,Divorced,female,Unemployed,,Christian,22_Silver Lane,child_but_age_gt_18
+22,Silver Lane,Mary,Morris,31,child,single,female,Planning and development surveyor,,No Religion,22_Silver Lane,child_but_age_gt_18
+28,Silver Lane,Clifford,Lawson,19,child,single,male,University Student,,Sikh,28_Silver Lane,child_but_age_gt_18
+5,Hill Lane,Robin,Anderson,33,child,single,male,"Nurse, children's",,No Religion,5_Hill Lane,child_but_age_gt_18
+14,Hill Lane,Karen,Jones,41,child,single,female,Water quality scientist,,No Religion,14_Hill Lane,child_but_age_gt_18
+14,Hill Lane,Amanda,Jones,39,child,single,female,Horticultural therapist,,No Religion,14_Hill Lane,child_but_age_gt_18
+16,Hill Lane,Katie,Matthews,40,child,single,female,Television floor manager,,Christian,16_Hill Lane,child_but_age_gt_18
+16,Hill Lane,Jacqueline,Matthews,39,child,single,female,Toxicologist,,Christian,16_Hill Lane,child_but_age_gt_18
+20,Hill Lane,Edward,Rogers,28,child,Divorced,male,Medical physicist,,Christian,20_Hill Lane,child_but_age_gt_18
+20,Hill Lane,Diane,Rogers,25,child,single,female,Museum/gallery curator,,No Religion,20_Hill Lane,child_but_age_gt_18
+21,Hill Lane,Dean,Brown,26,child,single,male,"Surveyor, building control",,No Religion,21_Hill Lane,child_but_age_gt_18
+32,Hill Lane,Claire,Coleman,19,child,single,female,University Student,,No Religion,32_Hill Lane,child_but_age_gt_18
+40,Hill Lane,Mandy,Walsh,40,child,single,female,Unemployed,,No Religion,40_Hill Lane,child_but_age_gt_18
+40,Hill Lane,Hilary,Walsh,38,child,single,female,Unemployed,,No Religion,40_Hill Lane,child_but_age_gt_18
+42,Hill Lane,Lynda,Randall,21,child,Divorced,female,University Student,,No Religion,42_Hill Lane,child_but_age_gt_18
+43,Hill Lane,Ross,Jones,30,child,Divorced,male,Database administrator,,Christian,43_Hill Lane,child_but_age_gt_18
+43,Hill Lane,Gemma,Evans-Jones,30,child,single,female,Theatre stage manager,,No Religion,43_Hill Lane,child_but_age_gt_18
+43,Hill Lane,Patrick,Evans-Jones,28,child,single,male,Retail buyer,,Christian,43_Hill Lane,child_but_age_gt_18
+43,Hill Lane,Donald,Evans-Jones,22,child,single,male,University Student,,No Religion,43_Hill Lane,child_but_age_gt_18
+16,Gold Knolls,Stewart,Smith,40,child,single,male,Chartered management accountant,,No Religion,16_Gold Knolls,child_but_age_gt_18
+19,Gold Knolls,Robert,Richardson,19,child,Divorced,male,University Student,,Christian,19_Gold Knolls,child_but_age_gt_18
+21,Gold Knolls,Phillip,Bell,19,child,single,male,University Student,,No Religion,21_Gold Knolls,child_but_age_gt_18
+28,Gold Knolls,Jay,Bell,21,child,single,male,University Student,,No Religion,28_Gold Knolls,child_but_age_gt_18
+29,Gold Knolls,Caroline,Brown-Robinson,24,child,single,female,"Restaurant manager, fast food",,No Religion,29_Gold Knolls,child_but_age_gt_18
+4,Clarke Terrace,Roy,Murray,40,child,single,male,Housing manager/officer,,Christian,4_Clarke Terrace,child_but_age_gt_18
+4,Clarke Terrace,Elizabeth,Murray,38,child,Divorced,female,English as a foreign language teacher,,Christian,4_Clarke Terrace,child_but_age_gt_18
+6,Clarke Terrace,Phillip,Johnson,32,child,single,male,Civil Service fast streamer,,Christian,6_Clarke Terrace,child_but_age_gt_18
+6,Clarke Terrace,Jacob,Johnson,30,child,single,male,Orthoptist,,No Religion,6_Clarke Terrace,child_but_age_gt_18
+6,Clarke Terrace,Irene,Johnson,23,child,single,female,"Teacher, primary school",,No Religion,6_Clarke Terrace,child_but_age_gt_18
+30,Clarke Terrace,Kevin,Jackson,45,child,single,male,Ship broker,,No Religion,30_Clarke Terrace,child_but_age_gt_18
+33,Clarke Terrace,Kirsty,Lee,27,child,Divorced,female,"Loss adjuster, chartered",,No Religion,33_Clarke Terrace,child_but_age_gt_18
+33,Clarke Terrace,Paula,Lee,25,child,single,female,"Journalist, newspaper",,No Religion,33_Clarke Terrace,child_but_age_gt_18
+41,Clarke Terrace,Diane,Hart,35,child,single,female,"Programme researcher, broadcasting/film/video",,No Religion,41_Clarke Terrace,child_but_age_gt_18
+41,Clarke Terrace,Elliot,Hart,32,child,single,male,"Accountant, chartered management",,No Religion,41_Clarke Terrace,child_but_age_gt_18
+1,Roberts Causeway,Naomi,Graham,31,child,Divorced,female,Leisure centre manager,,No Religion,1_Roberts Causeway,child_but_age_gt_18
+1,Roberts Causeway,Dawn,Graham,31,child,single,female,"Conservation officer, nature",,No Religion,1_Roberts Causeway,child_but_age_gt_18
+1,Roberts Causeway,Helen,Graham,27,child,Divorced,female,Management consultant,,No Religion,1_Roberts Causeway,child_but_age_gt_18
+6,Roberts Causeway,Donald,Palmer,23,child,Divorced,male,Financial adviser,,No Religion,6_Roberts Causeway,child_but_age_gt_18
+6,Roberts Causeway,Dennis,Palmer,19,child,single,male,Proofreader,,No Religion,6_Roberts Causeway,child_but_age_gt_18
+8,Roberts Causeway,Lindsey,Ahmed,20,child,single,female,University Student,,No Religion,8_Roberts Causeway,child_but_age_gt_18
+10,Roberts Causeway,Rita,Rogers,19,child,single,female,University Student,,No Religion,10_Roberts Causeway,child_but_age_gt_18
+3,Beverley Rapid,Connor,Iqbal,19,child,single,male,University Student,,Christian,3_Beverley Rapid,child_but_age_gt_18
+1,Taylor Crescent,Billy,Wood,32,child,single,male,"Surveyor, mining",,No Religion,1_Taylor Crescent,child_but_age_gt_18
+1,Taylor Crescent,Keith,Wood,32,child,single,male,Housing manager/officer,,No Religion,1_Taylor Crescent,child_but_age_gt_18
+1,Taylor Crescent,Amy,Wood,28,child,single,female,"Optician, dispensing",,No Religion,1_Taylor Crescent,child_but_age_gt_18
+2,Taylor Crescent,Sheila,Richardson,31,child,Divorced,female,Building control surveyor,,Christian,2_Taylor Crescent,child_but_age_gt_18
+8,Taylor Crescent,Jay,Kemp,19,child,single,male,University Student,,Christian,8_Taylor Crescent,child_but_age_gt_18
+10,Taylor Crescent,Helen,Whitehead,35,child,single,female,Proofreader,,Christian,10_Taylor Crescent,child_but_age_gt_18
+10,Taylor Crescent,Lindsey,Whitehead,35,child,Divorced,female,Software engineer,,Christian,10_Taylor Crescent,child_but_age_gt_18
+10,Taylor Crescent,Malcolm,Whitehead,31,child,single,male,"Engineer, electrical",,No Religion,10_Taylor Crescent,child_but_age_gt_18
+14,Taylor Crescent,David,Ford,24,child,single,male,Clinical embryologist,,No Religion,14_Taylor Crescent,child_but_age_gt_18
+14,Taylor Crescent,Lynne,Ford,22,child,Divorced,female,University Student,,No Religion,14_Taylor Crescent,child_but_age_gt_18
+16,Taylor Crescent,Sally,Johnson,30,child,single,female,Information systems manager,,Christian,16_Taylor Crescent,child_but_age_gt_18
+16,Taylor Crescent,Cameron,Johnson,28,child,single,male,"Scientist, water quality",,No Religion,16_Taylor Crescent,child_but_age_gt_18
+27,Taylor Crescent,Mohammed,Ford,20,child,single,male,University Student,,Christian,27_Taylor Crescent,child_but_age_gt_18
+34,Taylor Crescent,Clare,Cook,39,child,Divorced,female,Glass blower/designer,,No Religion,34_Taylor Crescent,child_but_age_gt_18
+34,Taylor Crescent,Carly,Cook,35,child,single,female,Manufacturing systems engineer,,No Religion,34_Taylor Crescent,child_but_age_gt_18
+34,Taylor Crescent,Samuel,Cook,32,child,single,male,Occupational therapist,,Christian,34_Taylor Crescent,child_but_age_gt_18
+43,Taylor Crescent,Jenna,Wood,31,child,single,female,Unemployed,,No Religion,43_Taylor Crescent,child_but_age_gt_18
+44,Taylor Crescent,Amber,Wilson,50,child,single,female,Unemployed,,No Religion,44_Taylor Crescent,child_but_age_gt_18
+44,Taylor Crescent,Lee,Wilson,46,child,single,male,Video editor,,No Religion,44_Taylor Crescent,child_but_age_gt_18
+44,Taylor Crescent,Alison,Wilson,43,child,single,female,Ergonomist,,No Religion,44_Taylor Crescent,child_but_age_gt_18
+46,Taylor Crescent,Abdul,Wilson,41,child,single,male,"Engineer, manufacturing",,Christian,46_Taylor Crescent,child_but_age_gt_18
+46,Taylor Crescent,Andrew,Wilson,40,child,single,male,"Conservator, furniture",,No Religion,46_Taylor Crescent,child_but_age_gt_18
+51,Taylor Crescent,Nicholas,Slater,27,child,single,male,Clinical psychologist,,No Religion,51_Taylor Crescent,child_but_age_gt_18
+51,Taylor Crescent,Ann,Slater,21,child,single,female,University Student,,Christian,51_Taylor Crescent,child_but_age_gt_18
+57,Taylor Crescent,Beth,Wright,20,child,Divorced,female,University Student,,No Religion,57_Taylor Crescent,child_but_age_gt_18
+62,Taylor Crescent,Danielle,Read,46,child,single,female,Glass blower/designer,Mental Disability,No Religion,62_Taylor Crescent,child_but_age_gt_18
+62,Taylor Crescent,Alice,Read,41,child,Divorced,female,Unemployed,,No Religion,62_Taylor Crescent,child_but_age_gt_18
+64,Taylor Crescent,Harry,Booth,44,child,single,male,"Geneticist, molecular",,Christian,64_Taylor Crescent,child_but_age_gt_18
+64,Taylor Crescent,Donald,Booth,38,child,single,male,"Designer, jewellery",,Christian,64_Taylor Crescent,child_but_age_gt_18
+74,Taylor Crescent,Natasha,Butler,21,child,single,female,University Student,,No Religion,74_Taylor Crescent,child_but_age_gt_18
+76,Taylor Crescent,Lynn,Thompson,19,child,single,female,University Student,,Christian,76_Taylor Crescent,child_but_age_gt_18
+86,Taylor Crescent,Melanie,Richards,25,child,single,female,Advice worker,,No Religion,86_Taylor Crescent,child_but_age_gt_18
+89,Taylor Crescent,Kevin,Ball,35,child,single,male,Unemployed,,No Religion,89_Taylor Crescent,child_but_age_gt_18
+93,Taylor Crescent,Max,Fraser,35,child,single,male,Ranger/warden,,No Religion,93_Taylor Crescent,child_but_age_gt_18
+101,Taylor Crescent,Allan,Fisher,36,child,single,male,Oncologist,,Christian,101_Taylor Crescent,child_but_age_gt_18
+101,Taylor Crescent,Amanda,Fisher,35,child,Divorced,female,Social worker,,No Religion,101_Taylor Crescent,child_but_age_gt_18
+101,Taylor Crescent,Clare,Fisher,34,child,single,female,Paediatric nurse,,Christian,101_Taylor Crescent,child_but_age_gt_18
+102,Taylor Crescent,Amanda,Schofield,24,child,single,female,Psychiatric nurse,,Christian,102_Taylor Crescent,child_but_age_gt_18
+102,Taylor Crescent,Leah,Schofield,23,child,single,female,"Engineer, mining",,No Religion,102_Taylor Crescent,child_but_age_gt_18
+102,Taylor Crescent,Victor,Schofield,19,child,single,male,University Student,,Christian,102_Taylor Crescent,child_but_age_gt_18
+103,Taylor Crescent,Jake,Davidson,26,child,single,male,Orthoptist,,No Religion,103_Taylor Crescent,child_but_age_gt_18
+103,Taylor Crescent,Kathleen,Davidson,23,child,Divorced,female,Special educational needs teacher,,No Religion,103_Taylor Crescent,child_but_age_gt_18
+104,Taylor Crescent,Olivia,Clark,26,child,single,female,Archivist,,No Religion,104_Taylor Crescent,child_but_age_gt_18
+104,Taylor Crescent,Sian,Clark,25,child,single,female,Dramatherapist,,No Religion,104_Taylor Crescent,child_but_age_gt_18
+110,Taylor Crescent,Simon,Hayward,36,child,single,male,Product/process development scientist,,No Religion,110_Taylor Crescent,child_but_age_gt_18
+110,Taylor Crescent,Alice,Hayward,24,child,single,female,Make,,Christian,110_Taylor Crescent,child_but_age_gt_18
+111,Taylor Crescent,Vanessa,Abbott,33,child,single,female,Charity fundraiser,,No Religion,111_Taylor Crescent,child_but_age_gt_18
+111,Taylor Crescent,George,Abbott,29,child,single,male,Chief Strategy Officer,,No Religion,111_Taylor Crescent,child_but_age_gt_18
+112,Taylor Crescent,Alison,Edwards,48,child,single,female,Naval architect,,Christian,112_Taylor Crescent,child_but_age_gt_18
+112,Taylor Crescent,Zoe,Edwards,47,child,single,female,Armed forces training and education officer,,Christian,112_Taylor Crescent,child_but_age_gt_18
+116,Taylor Crescent,Joanne,Brookes,45,child,Divorced,female,Video editor,,Christian,116_Taylor Crescent,child_but_age_gt_18
+116,Taylor Crescent,Barbara,Brookes,36,child,single,female,Barrister,,No Religion,116_Taylor Crescent,child_but_age_gt_18
+116,Taylor Crescent,Susan,Brookes,32,child,single,female,Health and safety adviser,,Christian,116_Taylor Crescent,child_but_age_gt_18
+117,Taylor Crescent,Aaron,Bates,41,child,Divorced,male,"Engineer, electrical",,Christian,117_Taylor Crescent,child_but_age_gt_18
+122,Taylor Crescent,Laura,Bibi,23,child,Divorced,female,Conference centre manager,,Christian,122_Taylor Crescent,child_but_age_gt_18
+125,Taylor Crescent,Callum,Rowe,29,child,Divorced,male,"Administrator, charities/voluntary organisations",,No Religion,125_Taylor Crescent,child_but_age_gt_18
+8,Egbert Street,Bernard,Foster,19,child,single,male,University Student,,No Religion,8_Egbert Street,child_but_age_gt_18
+17,Goldfish Terrace,Sheila,Bartlett,22,child,Divorced,female,University Student,,No Religion,17_Goldfish Terrace,child_but_age_gt_18
+1,Bates Street,Sophie,Spencer,41,child,Divorced,female,Unemployed,,Christian,1_Bates Street,child_but_age_gt_18
+1,Bates Street,Hazel,Spencer,38,child,single,female,Personal assistant,,No Religion,1_Bates Street,child_but_age_gt_18
+1,Bates Street,Bradley,Spencer,37,child,single,male,"Engineer, electronics",,Christian,1_Bates Street,child_but_age_gt_18
+1,Bates Street,Ronald,Pearce,33,child,single,male,Environmental education officer,,No Religion,1_Bates Street,child_but_age_gt_18
+3,Bates Street,Peter,Brown,26,child,single,male,"Journalist, broadcasting",,No Religion,3_Bates Street,child_but_age_gt_18
+10,Bates Street,Helen,Patel,30,child,single,female,Acupuncturist,,No Religion,10_Bates Street,child_but_age_gt_18
+11,Bates Street,Marcus,Smith,34,child,single,male,Tourism officer,,Christian,11_Bates Street,child_but_age_gt_18
+11,Bates Street,Rachel,Smith,32,child,single,female,"Restaurant manager, fast food",,,11_Bates Street,child_but_age_gt_18
+13,Bates Street,Nicole,May,39,child,single,female,"Journalist, newspaper",,Christian,13_Bates Street,child_but_age_gt_18
+13,Bates Street,Frances,May,35,child,single,female,"Engineer, materials",,No Religion,13_Bates Street,child_but_age_gt_18
+13,Bates Street,Melissa,May,35,child,Divorced,female,Optometrist,,Christian,13_Bates Street,child_but_age_gt_18
+13,Bates Street,Hazel,May,35,child,single,female,Merchant navy officer,,No Religion,13_Bates Street,child_but_age_gt_18
+18,Bates Street,Declan,Warner,38,child,Divorced,male,Financial trader,,No Religion,18_Bates Street,child_but_age_gt_18
+20,Bates Street,Harry,Kirk,34,child,single,male,Energy engineer,,Christian,20_Bates Street,child_but_age_gt_18
+23,Bates Street,Patricia,Allen,41,child,single,female,"Surveyor, land/geomatics",,Christian,23_Bates Street,child_but_age_gt_18
+30,Bates Street,Jean,Harrison,29,child,single,female,Toxicologist,,No Religion,30_Bates Street,child_but_age_gt_18
+34,Bates Street,Annette,Patel,47,child,Divorced,female,Hydrologist,,No Religion,34_Bates Street,child_but_age_gt_18
+34,Bates Street,Mandy,Patel,47,child,single,female,Primary school teacher,,Christian,34_Bates Street,child_but_age_gt_18
+34,Bates Street,Philip,Patel,44,child,Divorced,male,Lawyer,,Christian,34_Bates Street,child_but_age_gt_18
+34,Bates Street,Dale,Patel,43,child,Divorced,male,Unemployed,,Christian,34_Bates Street,child_but_age_gt_18
+35,Bates Street,Harry,Coates-Hartley,30,child,single,male,Air traffic controller,,No Religion,35_Bates Street,child_but_age_gt_18
+37,Bates Street,Cameron,Campbell,29,child,Divorced,male,Building services engineer,,No Religion,37_Bates Street,child_but_age_gt_18
+48,Bates Street,Jessica,Roberts,41,child,Divorced,female,Medical sales representative,,No Religion,48_Bates Street,child_but_age_gt_18
+48,Bates Street,Amelia,Roberts,37,child,Divorced,female,"Scientist, clinical (histocompatibility and immunogenetics)",,No Religion,48_Bates Street,child_but_age_gt_18
+48,Bates Street,Kate,Roberts,35,child,single,female,Film/video editor,,Christian,48_Bates Street,child_but_age_gt_18
+50,Bates Street,Eleanor,Smith-Mann,42,child,Divorced,female,"Therapist, speech and language",,Christian,50_Bates Street,child_but_age_gt_18
+52,Bates Street,Georgina,Webster,33,child,single,female,"Engineer, mining",,No Religion,52_Bates Street,child_but_age_gt_18
+52,Bates Street,Clifford,Webster,29,child,single,male,Forensic scientist,,No Religion,52_Bates Street,child_but_age_gt_18
+52,Bates Street,Bruce,Webster,25,child,Divorced,male,Artist,,No Religion,52_Bates Street,child_but_age_gt_18
+60,Bates Street,Christopher,Morrison,28,child,single,male,Sales executive,,No Religion,60_Bates Street,child_but_age_gt_18
+60,Bates Street,Kathryn,Morrison,25,child,single,female,Chiropodist,,No Religion,60_Bates Street,child_but_age_gt_18
+61,Bates Street,Bethany,Hewitt,40,child,single,female,"Surveyor, mining",,Christian,61_Bates Street,child_but_age_gt_18
+61,Bates Street,Steven,Hewitt,38,child,single,male,Health and safety adviser,,Christian,61_Bates Street,child_but_age_gt_18
+66,Bates Street,Kim,Allen,36,child,single,female,"Optician, dispensing",,No Religion,66_Bates Street,child_but_age_gt_18
+66,Bates Street,Cheryl,Allen,30,child,Divorced,female,Unemployed,,No Religion,66_Bates Street,child_but_age_gt_18
+66,Bates Street,Megan,Allen,29,child,single,female,Sports coach,,No Religion,66_Bates Street,child_but_age_gt_18
+66,Bates Street,Linda,Allen,24,child,single,female,Product designer,,No Religion,66_Bates Street,child_but_age_gt_18
+68,Bates Street,Leah,Connor,27,child,single,female,"Surveyor, hydrographic",,Christian,68_Bates Street,child_but_age_gt_18
+68,Bates Street,Andrew,Connor,24,child,single,male,Media planner,,No Religion,68_Bates Street,child_but_age_gt_18
+69,Bates Street,Lynn,James,38,child,Divorced,female,Statistician,,Christian,69_Bates Street,child_but_age_gt_18
+69,Bates Street,Nigel,James,34,child,single,male,Fisheries officer,,Christian,69_Bates Street,child_but_age_gt_18
+71,Bates Street,Valerie,Bryant,38,child,single,female,Conference centre manager,,Christian,71_Bates Street,child_but_age_gt_18
+71,Bates Street,Denise,Bryant,37,child,Divorced,female,Leisure centre manager,,Christian,71_Bates Street,child_but_age_gt_18
+81,Bates Street,Martin,James,22,child,single,male,University Student,,Christian,81_Bates Street,child_but_age_gt_18
+81,Bates Street,Henry,James,21,child,Divorced,male,Unemployed,,No Religion,81_Bates Street,child_but_age_gt_18
+84,Bates Street,Catherine,Burrows,19,child,single,female,University Student,,No Religion,84_Bates Street,child_but_age_gt_18
+87,Bates Street,Carole,Hargreaves,35,child,single,female,Environmental consultant,,No Religion,87_Bates Street,child_but_age_gt_18
+87,Bates Street,Trevor,Hargreaves,34,child,single,male,Quality manager,,No Religion,87_Bates Street,child_but_age_gt_18
+88,Bates Street,Glenn,Bailey,41,child,single,male,Building services engineer,,No Religion,88_Bates Street,child_but_age_gt_18
+88,Bates Street,Thomas,Bailey,37,child,single,male,Legal executive,,No Religion,88_Bates Street,child_but_age_gt_18
+88,Bates Street,Scott,Bailey,33,child,Divorced,male,"Therapist, horticultural",,No Religion,88_Bates Street,child_but_age_gt_18
+93,Bates Street,Allan,Clarke,27,child,Divorced,male,Pension scheme manager,,Christian,93_Bates Street,child_but_age_gt_18
+93,Bates Street,Colin,Clarke,23,child,single,male,"Engineer, biomedical",,Christian,93_Bates Street,child_but_age_gt_18
+101,Bates Street,Kelly,Dale,40,child,Divorced,female,"Investment banker, corporate",,No Religion,101_Bates Street,child_but_age_gt_18
+101,Bates Street,Catherine,Dale,36,child,single,female,"Development worker, international aid",,Christian,101_Bates Street,child_but_age_gt_18
+101,Bates Street,Amy,Dale,36,child,single,female,Web designer,,Christian,101_Bates Street,child_but_age_gt_18
+117,Bates Street,Marian,Gardner,20,child,Divorced,female,University Student,,No Religion,117_Bates Street,child_but_age_gt_18
+132,Bates Street,Caroline,Bibi,23,child,single,female,Contracting civil engineer,,No Religion,132_Bates Street,child_but_age_gt_18
+138,Bates Street,Ian,Thomas,34,child,Divorced,male,Land/geomatics surveyor,,Christian,138_Bates Street,child_but_age_gt_18
+138,Bates Street,Julian,Thomas,32,child,single,male,Field trials officer,,No Religion,138_Bates Street,child_but_age_gt_18
+140,Bates Street,Anna,Walker,24,child,single,female,Financial adviser,,Christian,140_Bates Street,child_but_age_gt_18
+145,Bates Street,Keith,Savage,23,child,single,male,"Engineer, aeronautical",,No Religion,145_Bates Street,child_but_age_gt_18
+153,Bates Street,Leigh,Ahmed,31,child,single,male,Community education officer,,No Religion,153_Bates Street,child_but_age_gt_18
+153,Bates Street,Denis,Ahmed,30,child,single,male,Freight forwarder,,No Religion,153_Bates Street,child_but_age_gt_18
+12,Lloyd Lights,Geoffrey,Holland,21,child,Divorced,male,University Student,,No Religion,12_Lloyd Lights,child_but_age_gt_18
+1,Hunter Mountains,Teresa,Barton,24,child,single,female,Chemical engineer,,No Religion,1_Hunter Mountains,child_but_age_gt_18
+1,Hunter Mountains,Gemma,Barton,22,child,single,female,University Student,,No Religion,1_Hunter Mountains,child_but_age_gt_18
+1,Hunter Mountains,Denise,Barton,20,child,single,female,University Student,,No Religion,1_Hunter Mountains,child_but_age_gt_18
+2,Hunter Mountains,Howard,Sutton,30,child,single,male,Mudlogger,,No Religion,2_Hunter Mountains,child_but_age_gt_18
+2,Hunter Mountains,Gregory,Sutton,29,child,single,male,Ship broker,,No Religion,2_Hunter Mountains,child_but_age_gt_18
+2,Hunter Mountains,Carly,Sutton,24,child,Divorced,female,Geophysical data processor,,No Religion,2_Hunter Mountains,child_but_age_gt_18
+2,Hunter Mountains,Luke,Sutton,22,child,single,male,University Student,,Christian,2_Hunter Mountains,child_but_age_gt_18
+4,Hunter Mountains,Lindsey,Turner,21,child,Divorced,female,University Student,,Christian,4_Hunter Mountains,child_but_age_gt_18
+6,Hunter Mountains,Nigel,Riley,35,child,single,male,Television camera operator,,Christian,6_Hunter Mountains,child_but_age_gt_18
+6,Hunter Mountains,Tracey,Riley,34,child,single,female,"Lighting technician, broadcasting/film/video",,Christian,6_Hunter Mountains,child_but_age_gt_18
+6,Hunter Mountains,Julie,Riley,32,child,Divorced,female,"Journalist, newspaper",,No Religion,6_Hunter Mountains,child_but_age_gt_18
+10,Hunter Mountains,Kimberley,Davies,33,child,single,female,Unemployed,,Christian,10_Hunter Mountains,child_but_age_gt_18
+10,Hunter Mountains,Mary,Davies,32,child,Divorced,female,"Restaurant manager, fast food",,Christian,10_Hunter Mountains,child_but_age_gt_18
+10,Hunter Mountains,Steven,Davies,31,child,single,male,Social researcher,,No Religion,10_Hunter Mountains,child_but_age_gt_18
+15,Hunter Mountains,Reece,Wilkins,24,child,single,male,Photographer,,Christian,15_Hunter Mountains,child_but_age_gt_18
+17,Hunter Mountains,Kate,Williams,30,child,Divorced,female,"Engineer, biomedical",,Christian,17_Hunter Mountains,child_but_age_gt_18
+17,Hunter Mountains,Glenn,Williams,26,child,single,male,Transport planner,,Christian,17_Hunter Mountains,child_but_age_gt_18
+17,Hunter Mountains,Amelia,Newman-Williams,22,child,Divorced,female,University Student,,No Religion,17_Hunter Mountains,child_but_age_gt_18
+2,Webb Avenue,Laura,Donnelly,25,child,single,female,Risk manager,,No Religion,2_Webb Avenue,child_but_age_gt_18
+2,Webb Avenue,Nigel,Donnelly,22,child,Widowed,male,University Student,,No Religion,2_Webb Avenue,child_but_age_gt_18
+3,Webb Avenue,Katherine,Waters,19,child,single,female,University Student,,No Religion,3_Webb Avenue,child_but_age_gt_18
+2,Coleman Crescent,Rosemary,Smith,37,child,single,female,Learning disability nurse,,Christian,2_Coleman Crescent,child_but_age_gt_18
+2,Coleman Crescent,Martin,Smith,33,child,single,male,"Education officer, museum",,Christian,2_Coleman Crescent,child_but_age_gt_18
+2,Coleman Crescent,Alison,Smith,32,child,single,female,Veterinary surgeon,,Christian,2_Coleman Crescent,child_but_age_gt_18
+5,Thistle Drive,Kevin,Brown,28,child,single,male,Health service manager,,No Religion,5_Thistle Drive,child_but_age_gt_18
+5,Thistle Drive,Vanessa,Rahman-Brown,27,child,single,female,Dancer,,No Religion,5_Thistle Drive,child_but_age_gt_18
+8,Thistle Drive,Joel,Humphries,32,child,single,male,Geophysical data processor,,No Religion,8_Thistle Drive,child_but_age_gt_18
+8,Thistle Drive,Eric,Humphries,30,child,single,male,Cartographer,,No Religion,8_Thistle Drive,child_but_age_gt_18
+8,Thistle Drive,Dawn,Humphries,27,child,single,female,"Producer, television/film/video",,No Religion,8_Thistle Drive,child_but_age_gt_18
+9,Thistle Drive,Duncan,King,23,child,Divorced,male,Air cabin crew,,Christian,9_Thistle Drive,child_but_age_gt_18
+12,Thistle Drive,Conor,Pritchard,39,child,single,male,"Teacher, early years/pre",,Christian,12_Thistle Drive,child_but_age_gt_18
+12,Thistle Drive,Kim,Pritchard,36,child,single,female,Unemployed,,No Religion,12_Thistle Drive,child_but_age_gt_18
+14,Thistle Drive,Beverley,Brown,21,child,single,female,University Student,,Christian,14_Thistle Drive,child_but_age_gt_18
+15,Thistle Drive,Sam,Sharp,21,child,single,male,University Student,,Christian,15_Thistle Drive,child_but_age_gt_18
+17,Thistle Drive,Irene,Davies,52,child,Divorced,female,"Buyer, retail",,Christian,17_Thistle Drive,child_but_age_gt_18
+17,Thistle Drive,Ross,Davies,47,child,Divorced,male,Cabin crew,,No Religion,17_Thistle Drive,child_but_age_gt_18
+21,Thistle Drive,Carl,Davies,23,child,Divorced,male,Armed forces operational officer,,No Religion,21_Thistle Drive,child_but_age_gt_18
+25,Thistle Drive,Gregory,Brown,30,child,single,male,Higher education lecturer,,No Religion,25_Thistle Drive,child_but_age_gt_18
+27,Thistle Drive,Oliver,Davies,37,child,single,male,Emergency planning/management officer,,Christian,27_Thistle Drive,child_but_age_gt_18
+27,Thistle Drive,Alexandra,Davies,36,child,single,female,Editorial assistant,,No Religion,27_Thistle Drive,child_but_age_gt_18
+27,Thistle Drive,Jacqueline,Davies,32,child,single,female,Research scientist (physical sciences),,Christian,27_Thistle Drive,child_but_age_gt_18
+27,Thistle Drive,Brian,Davies,30,child,single,male,"Therapist, occupational",,No Religion,27_Thistle Drive,child_but_age_gt_18
+28,Thistle Drive,Tony,Dale,28,child,Divorced,male,Office manager,,No Religion,28_Thistle Drive,child_but_age_gt_18
+28,Thistle Drive,Derek,Wilson-Dale,25,child,Divorced,male,Education administrator,,No Religion,28_Thistle Drive,child_but_age_gt_18
+28,Thistle Drive,Lesley,Wilson-Dale,21,child,single,female,University Student,,Christian,28_Thistle Drive,child_but_age_gt_18
+35,Thistle Drive,Charlotte,Patterson,34,child,single,female,"Restaurant manager, fast food",,No Religion,35_Thistle Drive,child_but_age_gt_18
+39,Thistle Drive,Douglas,Fitzgerald,24,child,single,male,"Designer, graphic",,Christian,39_Thistle Drive,child_but_age_gt_18
+39,Thistle Drive,Rosemary,Fitzgerald,21,child,Divorced,female,University Student,,No Religion,39_Thistle Drive,child_but_age_gt_18
+3,Kestrel Path,Alexandra,Gardner-Mason,29,child,single,female,"Scientist, research (life sciences)",,Christian,3_Kestrel Path,child_but_age_gt_18
+8,George Lane,Diana,Khan,32,child,Divorced,female,Marketing executive,,No Religion,8_George Lane,child_but_age_gt_18
+8,George Lane,Joanna,Khan,30,child,single,female,"Administrator, charities/voluntary organisations",,Christian,8_George Lane,child_but_age_gt_18
+8,George Lane,Jayne,Khan,24,child,single,female,"Engineer, structural",,Christian,8_George Lane,child_but_age_gt_18
+10,George Lane,Jade,Campbell,39,child,single,female,Media planner,,No Religion,10_George Lane,child_but_age_gt_18
+10,George Lane,Nicholas,Campbell,36,child,Divorced,male,Environmental manager,,No Religion,10_George Lane,child_but_age_gt_18
+10,George Lane,Helen,Campbell,35,child,single,female,Social worker,,No Religion,10_George Lane,child_but_age_gt_18
+1,Tomlinson Court,Jordan,Hawkins,34,child,single,male,Unemployed,,No Religion,1_Tomlinson Court,child_but_age_gt_18
+3,Tomlinson Court,Donna,Vincent,31,child,Divorced,female,"Designer, ceramics/pottery",,No Religion,3_Tomlinson Court,child_but_age_gt_18
+3,Tomlinson Court,Mohammad,Vincent,27,child,single,male,Conference centre manager,,No Religion,3_Tomlinson Court,child_but_age_gt_18
+4,Tomlinson Court,Sarah,Walsh,42,child,single,female,Heritage manager,,No Religion,4_Tomlinson Court,child_but_age_gt_18
+12,Tomlinson Court,Gerard,Begum,40,child,single,male,Colour technologist,,No Religion,12_Tomlinson Court,child_but_age_gt_18
+22,Tomlinson Court,Mohammad,Gregory,25,child,Divorced,male,"Horticulturist, amenity",,Christian,22_Tomlinson Court,child_but_age_gt_18
+22,Tomlinson Court,Sophie,Gregory,24,child,Divorced,female,Social researcher,,Christian,22_Tomlinson Court,child_but_age_gt_18
+29,Tomlinson Court,Adam,Dean-Patel,22,child,single,male,Astronomer,,No Religion,29_Tomlinson Court,child_but_age_gt_18
+37,Tomlinson Court,Alice,Hunter-Griffiths,39,child,single,female,Hydrographic surveyor,,No Religion,37_Tomlinson Court,child_but_age_gt_18
+37,Tomlinson Court,Tom,Hunter-Griffiths,39,child,single,male,Private music teacher,,No Religion,37_Tomlinson Court,child_but_age_gt_18
+47,Tomlinson Court,Joshua,Gardner,44,child,Divorced,male,Advertising account executive,,No Religion,47_Tomlinson Court,child_but_age_gt_18
+48,Tomlinson Court,Pauline,Lewis,28,child,single,female,"Administrator, sports",,No Religion,48_Tomlinson Court,child_but_age_gt_18
+48,Tomlinson Court,Tracy,Lewis,25,child,single,female,Neurosurgeon,,No Religion,48_Tomlinson Court,child_but_age_gt_18
+49,Tomlinson Court,Jean,Harrison,32,child,single,female,Mudlogger,,No Religion,49_Tomlinson Court,child_but_age_gt_18
+49,Tomlinson Court,Grace,Harrison,28,child,single,female,Applications developer,,Christian,49_Tomlinson Court,child_but_age_gt_18
+50,Tomlinson Court,Martyn,Hartley-Green,28,child,single,male,Company secretary,,No Religion,50_Tomlinson Court,child_but_age_gt_18
+50,Tomlinson Court,David,Hartley-Green,28,child,Divorced,male,Unemployed,,No Religion,50_Tomlinson Court,child_but_age_gt_18
+52,Tomlinson Court,Katie,Robson,24,child,Divorced,female,"Designer, multimedia",,Christian,52_Tomlinson Court,child_but_age_gt_18
+10,Lees Lodge,Ashleigh,Heath,22,child,Widowed,female,University Student,,No Religion,10_Lees Lodge,child_but_age_gt_18
+12,Lees Lodge,Edward,Warner,23,child,single,male,Insurance account manager,,No Religion,12_Lees Lodge,child_but_age_gt_18
+12,Lees Lodge,Nicole,Warner,22,child,single,female,University Student,,No Religion,12_Lees Lodge,child_but_age_gt_18
+13,Lees Lodge,Connor,Begum,37,child,single,male,Fish farm manager,,No Religion,13_Lees Lodge,child_but_age_gt_18
+13,Lees Lodge,Matthew,Watson,36,child,single,male,"Engineer, petroleum",,No Religion,13_Lees Lodge,child_but_age_gt_18
+13,Lees Lodge,Tom,Watson,35,child,single,male,Environmental health practitioner,,No Religion,13_Lees Lodge,child_but_age_gt_18
+8,Hargreaves Rest,Laura,Reed,41,child,single,female,Web designer,,Christian,8_Hargreaves Rest,child_but_age_gt_18
+8,Hargreaves Rest,Shannon,Reed,37,child,single,female,Claims inspector/assessor,,Christian,8_Hargreaves Rest,child_but_age_gt_18
+4,Lion Avenue,Martin,Marsh,52,child,married,male,Toxicologist,,No Religion,4_Lion Avenue,child_but_age_gt_18
+9,Lion Avenue,Joanne,Wilson,41,child,single,female,Dancer,,Christian,9_Lion Avenue,child_but_age_gt_18
+9,Lion Avenue,Jenna,Wilson,39,child,single,female,Quarry manager,,Christian,9_Lion Avenue,child_but_age_gt_18
+9,Lion Avenue,Andrea,Wilson,36,child,single,female,Pathologist,,No Religion,9_Lion Avenue,child_but_age_gt_18
+19,Lion Avenue,Declan,O'Neill,37,child,single,male,Tourist information centre manager,,No Religion,19_Lion Avenue,child_but_age_gt_18
+19,Lion Avenue,Carolyn,O'Neill,34,child,Divorced,female,Location manager,,No Religion,19_Lion Avenue,child_but_age_gt_18
+20,Lion Avenue,Leon,Barnes,32,child,single,male,Nature conservation officer,,No Religion,20_Lion Avenue,child_but_age_gt_18
+20,Lion Avenue,George,Barnes,26,child,single,male,Waste management officer,,No Religion,20_Lion Avenue,child_but_age_gt_18
+20,Lion Avenue,Ross,Barnes,23,child,single,male,Retail merchandiser,,No Religion,20_Lion Avenue,child_but_age_gt_18
+20,Lion Avenue,Tony,Barnes,23,child,Divorced,male,"Copywriter, advertising",,Muslim,20_Lion Avenue,child_but_age_gt_18
+13,Exeter Street,Liam,Davies,27,child,Divorced,male,Unemployed,,Hindu,13_Exeter Street,child_but_age_gt_18
+13,Exeter Street,Sarah,Davies,24,child,Divorced,female,Photographer,,No Religion,13_Exeter Street,child_but_age_gt_18
+9,Smith Close,Emma,Jackson,22,child,single,female,Chief Strategy Officer,,No Religion,9_Smith Close,child_but_age_gt_18
+13,Smith Close,Luke,Fowler,19,child,single,male,University Student,,No Religion,13_Smith Close,child_but_age_gt_18
+40,Smith Close,Grace,Fowler,29,child,Divorced,female,Museum/gallery curator,,Christian,40_Smith Close,child_but_age_gt_18
+1,Bletchley Avenue,Matthew,Clarke,21,child,Divorced,male,University Student,,No Religion,1_Bletchley Avenue,child_but_age_gt_18
+2,Bletchley Avenue,Yvonne,Ahmed,49,child,single,female,Secretary/administrator,,Christian,2_Bletchley Avenue,child_but_age_gt_18
+2,Bletchley Avenue,Kelly,Ahmed,47,child,single,female,"Accountant, chartered public finance",,Christian,2_Bletchley Avenue,child_but_age_gt_18
+4,Bletchley Avenue,Charlotte,Knight-Anderson,30,child,Divorced,female,Medical secretary,,No Religion,4_Bletchley Avenue,child_but_age_gt_18
+4,Bletchley Avenue,Carolyn,Knight-Anderson,29,child,single,female,"Civil engineer, consulting",,No Religion,4_Bletchley Avenue,child_but_age_gt_18
+4,Bletchley Avenue,Joel,Knight-Anderson,25,child,single,male,Occupational therapist,,No Religion,4_Bletchley Avenue,child_but_age_gt_18
+9,Bletchley Avenue,Alison,Willis,45,child,Divorced,female,"Accountant, chartered certified",,Christian,9_Bletchley Avenue,child_but_age_gt_18
+9,Bletchley Avenue,Stewart,Willis,41,child,Divorced,male,Surgeon,,Christian,9_Bletchley Avenue,child_but_age_gt_18
+25,Belle Street,Janet,Jones,22,child,single,female,University Student,,No Religion,25_Belle Street,child_but_age_gt_18
+43,Belle Street,Gillian,Thomson,26,child,single,female,Planning and development surveyor,,No Religion,43_Belle Street,child_but_age_gt_18
+50,Belle Street,Charles,Allen,30,child,single,male,Barrister,,Christian,50_Belle Street,child_but_age_gt_18
+50,Belle Street,Lawrence,Allen,27,child,single,male,Glass blower/designer,,No Religion,50_Belle Street,child_but_age_gt_18
+50,Belle Street,Tracy,Allen,23,child,single,female,"Designer, exhibition/display",,Christian,50_Belle Street,child_but_age_gt_18
+55,Belle Street,Sean,Saunders,31,child,single,male,Wellsite geologist,,Christian,55_Belle Street,child_but_age_gt_18
+57,Belle Street,Stacey,Davies,20,child,single,female,University Student,,Christian,57_Belle Street,child_but_age_gt_18
+59,Belle Street,Anne,White,40,child,single,female,Community pharmacist,,Christian,59_Belle Street,child_but_age_gt_18
+69,Belle Street,Tracy,James,33,child,Divorced,female,Farm manager,,No Religion,69_Belle Street,child_but_age_gt_18
+74,Belle Street,Lindsey,Yates,30,child,single,female,Tax inspector,,Christian,74_Belle Street,child_but_age_gt_18
+74,Belle Street,Dennis,Yates,30,child,Divorced,male,Podiatrist,,Christian,74_Belle Street,child_but_age_gt_18
+82,Belle Street,Megan,Bennett,25,child,single,female,"Engineer, site",,Christian,82_Belle Street,child_but_age_gt_18
+82,Belle Street,Howard,Bennett,22,child,single,male,University Student,,Christian,82_Belle Street,child_but_age_gt_18
+82,Belle Street,Gail,Bennett,21,child,single,female,University Student,,Christian,82_Belle Street,child_but_age_gt_18
+88,Belle Street,Marc,Matthews,27,child,single,male,"Programmer, multimedia",,Christian,88_Belle Street,child_but_age_gt_18
+90,Belle Street,Anna,Webb,30,child,single,female,Sales promotion account executive,,Christian,90_Belle Street,child_but_age_gt_18
+90,Belle Street,Sian,Webb,28,child,Divorced,female,Aid worker,,No Religion,90_Belle Street,child_but_age_gt_18
+94,Belle Street,Terry,Dickinson-Frost,47,child,single,male,Accommodation manager,,Christian,94_Belle Street,child_but_age_gt_18
+94,Belle Street,Shaun,Dickinson-Frost,44,child,single,male,"Engineer, electronics",,Christian,94_Belle Street,child_but_age_gt_18
+94,Belle Street,Philip,Dickinson-Frost,40,child,single,male,Heritage manager,,Christian,94_Belle Street,child_but_age_gt_18
+94,Belle Street,Sophie,Dickinson-Frost,37,child,single,female,Private music teacher,,No Religion,94_Belle Street,child_but_age_gt_18
+96,Belle Street,Vincent,Davis,36,child,Divorced,male,"Solicitor, Scotland",,Christian,96_Belle Street,child_but_age_gt_18
+96,Belle Street,Katy,Davis,35,child,single,female,"Designer, furniture",,Christian,96_Belle Street,child_but_age_gt_18
+96,Belle Street,Rhys,Davis,35,child,single,male,Cytogeneticist,,No Religion,96_Belle Street,child_but_age_gt_18
+101,Belle Street,Victoria,Leach,40,child,single,female,"Engineer, chemical",,Christian,101_Belle Street,child_but_age_gt_18
+101,Belle Street,Shirley,Leach,36,child,single,female,"Designer, jewellery",,Christian,101_Belle Street,child_but_age_gt_18
+101,Belle Street,Jacob,Leach,34,child,single,male,Technical author,,No Religion,101_Belle Street,child_but_age_gt_18
+107,Belle Street,Gordon,George,26,child,Widowed,male,Hydrographic surveyor,,Christian,107_Belle Street,child_but_age_gt_18
+107,Belle Street,Judith,George,24,child,single,female,Retail banker,,Christian,107_Belle Street,child_but_age_gt_18
+110,Belle Street,Joel,Wilson,22,child,single,male,University Student,,Christian,110_Belle Street,child_but_age_gt_18
+110,Belle Street,Bruce,Wilson,21,child,single,male,University Student,,Christian,110_Belle Street,child_but_age_gt_18
+124,Belle Street,Mohammed,Kay,20,child,Divorced,male,University Student,,Christian,124_Belle Street,child_but_age_gt_18
+125,Belle Street,Annette,Rogers,30,child,single,female,Commercial/residential surveyor,,Christian,125_Belle Street,child_but_age_gt_18
+125,Belle Street,Dale,Rogers,29,child,single,male,Radio broadcast assistant,,Christian,125_Belle Street,child_but_age_gt_18
+133,Belle Street,Laura,Parker,29,child,single,female,Technical brewer,,Christian,133_Belle Street,child_but_age_gt_18
+146,Belle Street,Natalie,Thomas,21,child,single,female,University Student,,No Religion,146_Belle Street,child_but_age_gt_18
+146,Belle Street,Bethany,Thomas,20,child,single,female,University Student,,No Religion,146_Belle Street,child_but_age_gt_18
+152,Belle Street,Gillian,Rowley,33,child,single,female,Financial controller,,Christian,152_Belle Street,child_but_age_gt_18
+153,Belle Street,Oliver,Bennett,34,child,Divorced,male,Land/geomatics surveyor,,No Religion,153_Belle Street,child_but_age_gt_18
+154,Belle Street,Lee,Sheppard,25,child,single,male,Unemployed,,No Religion,154_Belle Street,child_but_age_gt_18
+163,Belle Street,James,Kemp-Cunningham,39,child,single,male,Operational researcher,,Christian,163_Belle Street,child_but_age_gt_18
+163,Belle Street,Joyce,Kemp-Cunningham,31,child,single,female,Recycling officer,,Christian,163_Belle Street,child_but_age_gt_18
+163,Belle Street,Allan,Kemp-Cunningham,27,child,single,male,Psychiatrist,,Christian,163_Belle Street,child_but_age_gt_18
+163,Belle Street,Jack,Kemp-Cunningham,23,child,single,male,Unemployed,,Christian,163_Belle Street,child_but_age_gt_18
+165,Belle Street,Julian,Carter,39,child,single,male,"Teacher, English as a foreign language",,No Religion,165_Belle Street,child_but_age_gt_18
+165,Belle Street,June,Carter,29,child,Divorced,female,Retail manager,,No Religion,165_Belle Street,child_but_age_gt_18
+6,Statue Centers,Claire,Briggs,23,child,single,female,Firefighter,,Christian,6_Statue Centers,child_but_age_gt_18
+6,Statue Centers,Bryan,Briggs,19,child,single,male,University Student,,Christian,6_Statue Centers,child_but_age_gt_18
+10,Statue Centers,Frances,Kirk,23,child,single,female,"Psychologist, occupational",,Christian,10_Statue Centers,child_but_age_gt_18
+11,Statue Centers,Joshua,Robinson,38,child,single,male,"Engineer, energy",,Christian,11_Statue Centers,child_but_age_gt_18
+11,Statue Centers,Joel,Robinson,35,child,Divorced,male,International aid/development worker,,Christian,11_Statue Centers,child_but_age_gt_18
+13,Statue Centers,Lynne,Williams,24,child,single,female,Barista,,Christian,13_Statue Centers,child_but_age_gt_18
+17,Statue Centers,Claire,Lee-Fowler,23,child,single,female,Politician's assistant,,Christian,17_Statue Centers,child_but_age_gt_18
+17,Statue Centers,Jack,Lee-Fowler,19,child,single,male,University Student,,No Religion,17_Statue Centers,child_but_age_gt_18
+5,Smith Harbors,Ruth,Brady,36,child,single,female,Unemployed,,No Religion,5_Smith Harbors,child_but_age_gt_18
+5,Smith Harbors,Josh,Brady,36,child,single,male,Chief Executive Officer,,Christian,5_Smith Harbors,child_but_age_gt_18
+5,Smith Harbors,Dominic,Brady,33,child,Divorced,male,"Chemist, analytical",,Christian,5_Smith Harbors,child_but_age_gt_18
+5,Smith Harbors,Jordan,Brady,29,child,single,male,Colour technologist,,Christian,5_Smith Harbors,child_but_age_gt_18
+10,Smith Harbors,Shane,Berry,24,child,Divorced,male,Exhibition designer,,Christian,10_Smith Harbors,child_but_age_gt_18
+10,Smith Harbors,Brian,Berry,20,child,single,male,University Student,,No Religion,10_Smith Harbors,child_but_age_gt_18
+14,Smith Harbors,Bethan,Bradley,21,child,Divorced,female,University Student,,Christian,14_Smith Harbors,child_but_age_gt_18
+14,Smith Harbors,Georgina,Bradley,20,child,single,female,University Student,,Christian,14_Smith Harbors,child_but_age_gt_18
+20,Smith Harbors,Lynne,Birch,19,child,single,female,University Student,,Christian,20_Smith Harbors,child_but_age_gt_18
+24,Smith Harbors,Russell,Davies,25,child,single,male,Dentist,Mental Disability,Christian,24_Smith Harbors,child_but_age_gt_18
+24,Smith Harbors,Danny,Parker-Davies,24,child,single,male,Set designer,,No Religion,24_Smith Harbors,child_but_age_gt_18
+24,Smith Harbors,Alexandra,Parker-Davies,20,child,single,female,University Student,,Christian,24_Smith Harbors,child_but_age_gt_18
+25,Smith Harbors,Malcolm,Booth,45,child,Divorced,male,Financial adviser,,No Religion,25_Smith Harbors,child_but_age_gt_18
+25,Smith Harbors,Hilary,Booth,39,child,single,female,Immunologist,,No Religion,25_Smith Harbors,child_but_age_gt_18
+25,Smith Harbors,Ben,Booth,36,child,single,male,Firefighter,,No Religion,25_Smith Harbors,child_but_age_gt_18
+26,Smith Harbors,Brenda,Thomas,21,child,single,female,University Student,,No Religion,26_Smith Harbors,child_but_age_gt_18
+44,Smith Harbors,Neil,Harrison,30,child,Divorced,male,Legal executive,,Christian,44_Smith Harbors,child_but_age_gt_18
+44,Smith Harbors,Adrian,Harrison,28,child,single,male,Logistics and distribution manager,,No Religion,44_Smith Harbors,child_but_age_gt_18
+55,Smith Harbors,Neil,Heath,28,child,Divorced,male,Sport and exercise psychologist,,No Religion,55_Smith Harbors,child_but_age_gt_18
+55,Smith Harbors,Melanie,Heath,26,child,Divorced,female,Architectural technologist,,Christian,55_Smith Harbors,child_but_age_gt_18
+55,Smith Harbors,Gordon,Heath,23,child,single,male,Counselling psychologist,,Christian,55_Smith Harbors,child_but_age_gt_18
+55,Smith Harbors,Jayne,Heath,20,child,single,female,University Student,,No Religion,55_Smith Harbors,child_but_age_gt_18
+59,Smith Harbors,Josh,Dobson,41,child,single,male,Arts administrator,,No Religion,59_Smith Harbors,child_but_age_gt_18
+59,Smith Harbors,William,Dobson,37,child,single,male,"Engineer, biomedical",,Christian,59_Smith Harbors,child_but_age_gt_18
+60,Smith Harbors,Judith,Wilson,38,child,single,female,Dance movement psychotherapist,,No Religion,60_Smith Harbors,child_but_age_gt_18
+60,Smith Harbors,Nathan,Wilson,33,child,single,male,Tour manager,,No Religion,60_Smith Harbors,child_but_age_gt_18
+62,Smith Harbors,Hollie,Warren,41,child,single,female,"Secretary, company",,No Religion,62_Smith Harbors,child_but_age_gt_18
+62,Smith Harbors,Suzanne,Warren,37,child,single,female,"Surveyor, hydrographic",,Christian,62_Smith Harbors,child_but_age_gt_18
+63,Smith Harbors,Martin,Griffiths,33,child,single,male,Mudlogger,,Christian,63_Smith Harbors,child_but_age_gt_18
+63,Smith Harbors,Emma,Griffiths,31,child,Divorced,female,Geophysical data processor,,Christian,63_Smith Harbors,child_but_age_gt_18
+68,Smith Harbors,Ashley,Smith,31,child,single,male,Medical laboratory scientific officer,,No Religion,68_Smith Harbors,child_but_age_gt_18
+68,Smith Harbors,Marilyn,Smith,29,child,single,female,Data processing manager,,No Religion,68_Smith Harbors,child_but_age_gt_18
+68,Smith Harbors,Antony,Smith,28,child,single,male,Unemployed,,No Religion,68_Smith Harbors,child_but_age_gt_18
+69,Smith Harbors,Joyce,Singh-Hardy,32,child,single,female,Musician,,Christian,69_Smith Harbors,child_but_age_gt_18
+69,Smith Harbors,Gemma,Singh-Hardy,28,child,single,female,Tax inspector,,No Religion,69_Smith Harbors,child_but_age_gt_18
+69,Smith Harbors,Maria,Singh-Hardy,25,child,single,female,Audiological scientist,,No Religion,69_Smith Harbors,child_but_age_gt_18
+69,Smith Harbors,Bethan,Singh-Hardy,24,child,single,female,Community pharmacist,,No Religion,69_Smith Harbors,child_but_age_gt_18
+71,Smith Harbors,Lesley,Carpenter,19,child,single,female,University Student,,Christian,71_Smith Harbors,child_but_age_gt_18
+74,Smith Harbors,Howard,Hanson,30,child,single,male,Prison officer,,No Religion,74_Smith Harbors,child_but_age_gt_18
+74,Smith Harbors,Janet,Hanson,27,child,single,female,Marketing executive,,No Religion,74_Smith Harbors,child_but_age_gt_18
+74,Smith Harbors,Marion,Hanson,27,child,single,female,Building control surveyor,,No Religion,74_Smith Harbors,child_but_age_gt_18
+74,Smith Harbors,Gregory,Hanson,20,child,single,male,University Student,,Christian,74_Smith Harbors,child_but_age_gt_18
+76,Smith Harbors,Jeremy,Sheppard,22,child,single,male,University Student,,Christian,76_Smith Harbors,child_but_age_gt_18
+76,Smith Harbors,Bernard,Sheppard,19,child,single,male,University Student,,Christian,76_Smith Harbors,child_but_age_gt_18
+77,Smith Harbors,Gerald,Thomas,20,child,single,male,University Student,,Christian,77_Smith Harbors,child_but_age_gt_18
+83,Smith Harbors,Ellie,Rice,34,child,single,female,Unemployed,,Christian,83_Smith Harbors,child_but_age_gt_18
+83,Smith Harbors,Joanna,Rice,31,child,single,female,"Scientist, research (medical)",,Christian,83_Smith Harbors,child_but_age_gt_18
+85,Smith Harbors,Louis,Hilton,28,child,single,male,Medical illustrator,,No Religion,85_Smith Harbors,child_but_age_gt_18
+86,Smith Harbors,Caroline,Hunt,31,child,single,female,Pharmacologist,,Christian,86_Smith Harbors,child_but_age_gt_18
+91,Smith Harbors,Paul,Gill,21,child,single,male,University Student,,No Religion,91_Smith Harbors,child_but_age_gt_18
+96,Smith Harbors,Julie,Mills,27,child,single,female,Product designer,,No Religion,96_Smith Harbors,child_but_age_gt_18
+98,Smith Harbors,Kevin,Price,33,child,Divorced,male,Health promotion specialist,,No Religion,98_Smith Harbors,child_but_age_gt_18
+98,Smith Harbors,Marcus,Price,32,child,Divorced,male,"Biochemist, clinical",,No Religion,98_Smith Harbors,child_but_age_gt_18
+103,Smith Harbors,Geoffrey,Shaw,25,child,single,male,"Surveyor, quantity",,Christian,103_Smith Harbors,child_but_age_gt_18
+108,Smith Harbors,Heather,Carter,22,child,Divorced,female,University Student,,Christian,108_Smith Harbors,child_but_age_gt_18
+110,Smith Harbors,George,Davies,25,child,single,male,"Psychologist, sport and exercise",,Christian,110_Smith Harbors,child_but_age_gt_18
+111,Smith Harbors,Charlotte,McDonald,25,child,single,female,Dealer,,No Religion,111_Smith Harbors,child_but_age_gt_18
+111,Smith Harbors,Brandon,McDonald,23,child,Divorced,male,"Social research officer, government",,No Religion,111_Smith Harbors,child_but_age_gt_18
+113,Smith Harbors,Jake,Watson,29,child,single,male,"Education officer, museum",,Christian,113_Smith Harbors,child_but_age_gt_18
+115,Smith Harbors,Declan,Evans,19,child,single,male,University Student,,No Religion,115_Smith Harbors,child_but_age_gt_18
+116,Smith Harbors,Clive,Davies,19,child,single,male,University Student,,Christian,116_Smith Harbors,child_but_age_gt_18
+126,Smith Harbors,Gordon,Jones,42,child,single,male,Public house manager,,No Religion,126_Smith Harbors,child_but_age_gt_18
+126,Smith Harbors,Francis,Ellis,41,child,single,male,Sports coach,,No Religion,126_Smith Harbors,child_but_age_gt_18
+131,Smith Harbors,Ross,Kelly,36,child,single,male,Science writer,,Christian,131_Smith Harbors,child_but_age_gt_18
+131,Smith Harbors,Diana,Kelly,36,child,Divorced,female,Clinical biochemist,,Christian,131_Smith Harbors,child_but_age_gt_18
+131,Smith Harbors,Benjamin,Kelly,31,child,single,male,Research scientist (medical),,Christian,131_Smith Harbors,child_but_age_gt_18
+132,Smith Harbors,Shannon,Williams,26,child,single,female,Conference centre manager,,,132_Smith Harbors,child_but_age_gt_18
+135,Smith Harbors,Douglas,Morris,31,child,single,male,"Clinical scientist, histocompatibility and immunogenetics",,No Religion,135_Smith Harbors,child_but_age_gt_18
+135,Smith Harbors,Katy,Shah,30,child,single,female,Unemployed,,Christian,135_Smith Harbors,child_but_age_gt_18
+135,Smith Harbors,Karl,Shah,28,child,single,male,"Designer, blown glass/stained glass",,Christian,135_Smith Harbors,child_but_age_gt_18
+135,Smith Harbors,Ben,Shah,21,child,Divorced,male,University Student,,No Religion,135_Smith Harbors,child_but_age_gt_18
+138,Smith Harbors,Frank,Taylor,29,child,single,male,Geophysical data processor,,No Religion,138_Smith Harbors,child_but_age_gt_18
+138,Smith Harbors,Graeme,Taylor,29,child,single,male,Intelligence analyst,,No Religion,138_Smith Harbors,child_but_age_gt_18
+138,Smith Harbors,Mary,Taylor,28,child,single,female,Sub,,No Religion,138_Smith Harbors,child_but_age_gt_18
+139,Smith Harbors,Alison,Ellis,19,child,Divorced,female,University Student,,No Religion,139_Smith Harbors,child_but_age_gt_18
+144,Smith Harbors,Gavin,Smith,41,child,single,male,Drilling engineer,,No Religion,144_Smith Harbors,child_but_age_gt_18
+144,Smith Harbors,Jemma,Smith,41,child,single,female,"Accountant, chartered",,No Religion,144_Smith Harbors,child_but_age_gt_18
+144,Smith Harbors,Amelia,Smith,40,child,single,female,"Psychologist, educational",,No Religion,144_Smith Harbors,child_but_age_gt_18
+144,Smith Harbors,Lee,Smith,40,child,single,male,Research scientist (life sciences),,No Religion,144_Smith Harbors,child_but_age_gt_18
+145,Smith Harbors,Victor,Patel,36,child,single,male,Economist,,Christian,145_Smith Harbors,child_but_age_gt_18
+145,Smith Harbors,Graham,Patel,34,child,single,male,Insurance account manager,,No Religion,145_Smith Harbors,child_but_age_gt_18
+148,Smith Harbors,Jason,Bishop,21,child,single,male,University Student,,Christian,148_Smith Harbors,child_but_age_gt_18
+148,Smith Harbors,Hannah,Bishop,20,child,single,female,University Student,,Christian,148_Smith Harbors,child_but_age_gt_18
+148,Smith Harbors,Hayley,Bishop,20,child,Divorced,female,University Student,,No Religion,148_Smith Harbors,child_but_age_gt_18
+150,Smith Harbors,Sheila,Coleman,20,child,single,female,University Student,,No Religion,150_Smith Harbors,child_but_age_gt_18
+154,Smith Harbors,Melissa,Dean,34,child,single,female,Control and instrumentation engineer,,No Religion,154_Smith Harbors,child_but_age_gt_18
+154,Smith Harbors,Pauline,Dean,33,child,Divorced,female,Building services engineer,,No Religion,154_Smith Harbors,child_but_age_gt_18
+154,Smith Harbors,Emily,Dean,29,child,Divorced,female,Lobbyist,,No Religion,154_Smith Harbors,child_but_age_gt_18
+154,Smith Harbors,Ruth,Dean,27,child,Divorced,female,"Doctor, general practice",,No Religion,154_Smith Harbors,child_but_age_gt_18
+156,Smith Harbors,Shirley,Reeves,20,child,single,female,University Student,,No Religion,156_Smith Harbors,child_but_age_gt_18
+158,Smith Harbors,Bernard,Simmons,29,child,Divorced,male,Insurance broker,,Christian,158_Smith Harbors,child_but_age_gt_18
+158,Smith Harbors,Nicholas,Simmons,29,child,Divorced,male,Chartered management accountant,,Christian,158_Smith Harbors,child_but_age_gt_18
+166,Smith Harbors,Christopher,White,35,child,single,male,Careers information officer,,No Religion,166_Smith Harbors,child_but_age_gt_18
+166,Smith Harbors,Rhys,Adams-White,31,child,Divorced,male,Nature conservation officer,,Christian,166_Smith Harbors,child_but_age_gt_18
+166,Smith Harbors,Jonathan,Adams-White,27,child,single,male,Call centre manager,,No Religion,166_Smith Harbors,child_but_age_gt_18
+176,Smith Harbors,Leslie,Miah,29,child,Divorced,male,"Psychotherapist, dance movement",,No Religion,176_Smith Harbors,child_but_age_gt_18
+176,Smith Harbors,Alexandra,Miah,25,child,Divorced,female,Chief Financial Officer,,No Religion,176_Smith Harbors,child_but_age_gt_18
+178,Smith Harbors,Claire,Thomas,20,child,Divorced,female,University Student,,No Religion,178_Smith Harbors,child_but_age_gt_18
+180,Smith Harbors,Alice,Barton,31,child,single,female,Chief Marketing Officer,,No Religion,180_Smith Harbors,child_but_age_gt_18
+180,Smith Harbors,Jason,Barton,29,child,single,male,Minerals surveyor,,Christian,180_Smith Harbors,child_but_age_gt_18
+181,Smith Harbors,Lisa,Pearce,25,child,Divorced,female,Microbiologist,,No Religion,181_Smith Harbors,child_but_age_gt_18
+182,Smith Harbors,Antony,Simpson,19,child,single,male,University Student,,No Religion,182_Smith Harbors,child_but_age_gt_18
+186,Smith Harbors,Clare,Lawrence,20,child,single,female,University Student,,Christian,186_Smith Harbors,child_but_age_gt_18
+188,Smith Harbors,Ronald,Barker,19,child,Divorced,male,University Student,,No Religion,188_Smith Harbors,child_but_age_gt_18
+188,Smith Harbors,Bradley,Barker,19,child,single,male,University Student,,No Religion,188_Smith Harbors,child_but_age_gt_18
+16,Taylor Well,Josephine,Price,38,child,single,female,Unemployed,,Christian,16_Taylor Well,child_but_age_gt_18
+16,Taylor Well,Brett,Price,31,child,single,male,Chief of Staff,,Christian,16_Taylor Well,child_but_age_gt_18
+28,Taylor Well,Angela,Evans,33,child,single,female,"Psychotherapist, child",,Christian,28_Taylor Well,child_but_age_gt_18
+28,Taylor Well,Shaun,Evans,29,child,Divorced,male,Call centre manager,,Christian,28_Taylor Well,child_but_age_gt_18
+28,Taylor Well,Leslie,Evans,26,child,single,male,Research scientist (life sciences),,Christian,28_Taylor Well,child_but_age_gt_18
+30,Taylor Well,Kathleen,Russell,33,child,single,female,Camera operator,,Christian,30_Taylor Well,child_but_age_gt_18
+30,Taylor Well,Lauren,Russell,30,child,Divorced,female,Actuary,,Christian,30_Taylor Well,child_but_age_gt_18
+6,Canary Crescent,Martyn,Pratt-Curtis,20,child,single,male,"Sound technician, broadcasting/film/video",,Christian,6_Canary Crescent,child_but_age_gt_18
+8,Canary Crescent,Emma,Curtis,23,child,Divorced,female,Advertising art director,,Christian,8_Canary Crescent,child_but_age_gt_18
+8,Canary Crescent,Megan,Curtis,19,child,single,female,Electronics engineer,,No Religion,8_Canary Crescent,child_but_age_gt_18
+13,Simpson Mall,Nicole,Garner,21,child,single,female,University Student,,Muslim,13_Simpson Mall,child_but_age_gt_18
+13,Simpson Mall,Angela,Garner,20,child,single,female,Glass blower/designer,,Muslim,13_Simpson Mall,child_but_age_gt_18
+33,Simpson Mall,Yvonne,Hill,39,child,single,female,"Nurse, learning disability",,No Religion,33_Simpson Mall,child_but_age_gt_18
+35,Simpson Mall,Grace,Hewitt,37,child,single,female,"Engineer, biomedical",,Christian,35_Simpson Mall,child_but_age_gt_18
+1,Ashton Forges,Diane,Murphy,27,child,single,female,Music tutor,,Christian,1_Ashton Forges,child_but_age_gt_18
+1,Ashton Forges,Gerald,Murphy,25,child,single,male,Fine artist,,Christian,1_Ashton Forges,child_but_age_gt_18
+4,Ashton Forges,Linda,Holland,28,child,Divorced,female,"Engineer, petroleum",,No Religion,4_Ashton Forges,child_but_age_gt_18
+4,Ashton Forges,Jacqueline,Holland,25,child,Divorced,female,"Producer, television/film/video",,No Religion,4_Ashton Forges,child_but_age_gt_18
+7,Ashton Forges,Conor,Clarke-Briggs,30,child,single,male,Theatre stage manager,,No Religion,7_Ashton Forges,child_but_age_gt_18
+16,Ashton Forges,Carolyn,Murphy,43,child,single,female,Medical sales representative,,No Religion,16_Ashton Forges,child_but_age_gt_18
+16,Ashton Forges,Nicholas,Murphy,41,child,single,male,Animal technologist,,No Religion,16_Ashton Forges,child_but_age_gt_18
+17,Ashton Forges,Joanne,Harrison,32,child,single,female,Operations geologist,,No Religion,17_Ashton Forges,child_but_age_gt_18
+17,Ashton Forges,Denise,Harrison,30,child,single,female,Water quality scientist,,Christian,17_Ashton Forges,child_but_age_gt_18
+17,Ashton Forges,Kerry,Harrison,27,child,single,female,Web designer,,No Religion,17_Ashton Forges,child_but_age_gt_18
+18,Ashton Forges,Hollie,Moran,28,child,Divorced,female,Unemployed,,Christian,18_Ashton Forges,child_but_age_gt_18
+18,Ashton Forges,Malcolm,Moran,23,child,single,male,Consulting civil engineer,,Christian,18_Ashton Forges,child_but_age_gt_18
+18,Ashton Forges,Bradley,Moran,23,child,single,male,Lobbyist,,Christian,18_Ashton Forges,child_but_age_gt_18
+25,Ashton Forges,Jake,Gilbert,21,child,single,male,University Student,,Christian,25_Ashton Forges,child_but_age_gt_18
+26,Ashton Forges,Julie,Metcalfe,28,child,single,female,Legal secretary,,Christian,26_Ashton Forges,child_but_age_gt_18
+26,Ashton Forges,Claire,Metcalfe,27,child,Divorced,female,Unemployed,,Christian,26_Ashton Forges,child_but_age_gt_18
+26,Ashton Forges,Leonard,Metcalfe,23,child,Widowed,male,Computer games developer,,No Religion,26_Ashton Forges,child_but_age_gt_18
+33,Ashton Forges,Eleanor,Campbell,39,child,Divorced,female,Sales executive,,No Religion,33_Ashton Forges,child_but_age_gt_18
+44,Ashton Forges,Bernard,Morris,33,child,single,male,"Civil engineer, consulting",,Christian,44_Ashton Forges,child_but_age_gt_18
+1,Winter Street,Mohammad,Andrews,46,child,single,male,"Runner, broadcasting/film/video",,No Religion,1_Winter Street,child_but_age_gt_18
+1,Winter Street,Suzanne,Andrews,46,child,single,female,"Education officer, environmental",,No Religion,1_Winter Street,child_but_age_gt_18
+1,Winter Street,Antony,Andrews,42,child,single,male,Recycling officer,,No Religion,1_Winter Street,child_but_age_gt_18
+2,Winter Street,Tom,Foster,29,child,single,male,Systems developer,,Christian,2_Winter Street,child_but_age_gt_18
+7,Winter Street,Derek,Vincent,46,child,single,male,Futures trader,,No Religion,7_Winter Street,child_but_age_gt_18
+7,Winter Street,Fiona,Vincent,43,child,single,female,Community arts worker,,No Religion,7_Winter Street,child_but_age_gt_18
+9,Winter Street,Suzanne,Moore,22,child,Divorced,female,University Student,,No Religion,9_Winter Street,child_but_age_gt_18
+13,Winter Street,Glen,Howard,19,child,single,male,University Student,,No Religion,13_Winter Street,child_but_age_gt_18
+18,Winter Street,Brian,Hughes,19,child,single,male,University Student,,Christian,18_Winter Street,child_but_age_gt_18
+22,Winter Street,Pamela,Young,22,child,single,female,Plant breeder/geneticist,,Hindu,22_Winter Street,child_but_age_gt_18
+22,Winter Street,Wayne,Young,20,child,single,male,University Student,,Hindu,22_Winter Street,child_but_age_gt_18
+23,Winter Street,Shannon,Clarke,24,child,single,female,Medical illustrator,,No Religion,23_Winter Street,child_but_age_gt_18
+23,Winter Street,Oliver,Clarke,23,child,Divorced,male,Television production assistant,,No Religion,23_Winter Street,child_but_age_gt_18
+25,Winter Street,Henry,Dale,19,child,Divorced,male,University Student,,Christian,25_Winter Street,child_but_age_gt_18
+2,Buckley Landing,Elizabeth,Green,20,child,single,female,University Student,,No Religion,2_Buckley Landing,child_but_age_gt_18
+6,Buckley Landing,Natasha,White-White,26,child,single,female,Higher education lecturer,,Christian,6_Buckley Landing,child_but_age_gt_18
+6,Buckley Landing,Christopher,White-White,26,child,single,male,Hospital doctor,,Christian,6_Buckley Landing,child_but_age_gt_18
+14,Buckley Landing,Dale,King,21,child,single,male,University Student,,No Religion,14_Buckley Landing,child_but_age_gt_18
+2,Kent Point,Samantha,Shaw,46,child,single,female,Tax inspector,,No Religion,2_Kent Point,child_but_age_gt_18
+2,Kent Point,Bernard,Shaw,43,child,single,male,Control and instrumentation engineer,,No Religion,2_Kent Point,child_but_age_gt_18
+2,Kent Point,Russell,Shaw,39,child,single,male,Television camera operator,,Hindu,2_Kent Point,child_but_age_gt_18
+6,Kent Point,Kimberley,Mellor,36,child,Divorced,female,English as a foreign language teacher,,No Religion,6_Kent Point,child_but_age_gt_18
+21,Kent Point,Derek,Morton,43,child,Divorced,male,Art gallery manager,,Christian,21_Kent Point,child_but_age_gt_18
+29,Kent Point,Shannon,Carr,22,child,Divorced,female,University Student,,No Religion,29_Kent Point,child_but_age_gt_18
+31,Kent Point,Christopher,Patel,46,child,single,male,Chief Operating Officer,,Christian,31_Kent Point,child_but_age_gt_18
+31,Kent Point,Jacob,Patel,44,child,single,male,Financial controller,,Christian,31_Kent Point,child_but_age_gt_18
+31,Kent Point,Elliot,Patel,41,child,single,male,Logistics and distribution manager,,Christian,31_Kent Point,child_but_age_gt_18
+46,Kent Point,Amber,Stevens,23,child,single,female,"Sales professional, IT",,Christian,46_Kent Point,child_but_age_gt_18
+48,Kent Point,Ben,Franklin,30,child,single,male,Phytotherapist,Physical Disability,Christian,48_Kent Point,child_but_age_gt_18
+60,Kent Point,Deborah,Smith,23,child,Divorced,female,Social worker,,Christian,60_Kent Point,child_but_age_gt_18
+60,Kent Point,Iain,Smith,20,child,single,male,University Student,,No Religion,60_Kent Point,child_but_age_gt_18
+72,Kent Point,Samantha,Briggs,25,child,Divorced,female,"Psychotherapist, dance movement",,Christian,72_Kent Point,child_but_age_gt_18
+72,Kent Point,Alan,Briggs,21,child,single,male,University Student,,Christian,72_Kent Point,child_but_age_gt_18
+3,Ambrosia Drive,Tony,Morris,22,child,single,male,University Student,,Christian,3_Ambrosia Drive,child_but_age_gt_18
+10,Ambrosia Drive,Deborah,Cole,19,child,Divorced,female,University Student,,Christian,10_Ambrosia Drive,child_but_age_gt_18
+18,Ambrosia Drive,Nicholas,Bell,19,child,single,male,University Student,,No Religion,18_Ambrosia Drive,child_but_age_gt_18
+18,Ambrosia Drive,Caroline,Bell,19,child,single,female,University Student,,No Religion,18_Ambrosia Drive,child_but_age_gt_18
+19,Ambrosia Drive,Charles,Smith,42,child,single,male,Toxicologist,,No Religion,19_Ambrosia Drive,child_but_age_gt_18
+21,Ambrosia Drive,Jane,Thompson,25,child,single,female,Accounting technician,,Christian,21_Ambrosia Drive,child_but_age_gt_18
+21,Ambrosia Drive,Brenda,Thompson,22,child,Divorced,female,University Student,,Christian,21_Ambrosia Drive,child_but_age_gt_18
+23,Ambrosia Drive,Daniel,McCarthy,22,child,single,male,University Student,,No Religion,23_Ambrosia Drive,child_but_age_gt_18
+25,Ambrosia Drive,Jeremy,Edwards,27,child,single,male,Marine scientist,,No Religion,25_Ambrosia Drive,child_but_age_gt_18
+25,Ambrosia Drive,Vanessa,Edwards,23,child,single,female,"Social research officer, government",,No Religion,25_Ambrosia Drive,child_but_age_gt_18
+25,Ambrosia Drive,Wendy,Edwards,20,child,single,female,University Student,,No Religion,25_Ambrosia Drive,child_but_age_gt_18
+28,Ambrosia Drive,Shirley,Murray,24,child,single,female,Financial planner,,Christian,28_Ambrosia Drive,child_but_age_gt_18
+28,Ambrosia Drive,Gregory,Murray,19,child,single,male,University Student,,Christian,28_Ambrosia Drive,child_but_age_gt_18
+29,Ambrosia Drive,Janice,Johnson,26,child,single,female,"Therapist, sports",,No Religion,29_Ambrosia Drive,child_but_age_gt_18
+32,Ambrosia Drive,Patricia,Bull,19,child,Divorced,female,University Student,,Christian,32_Ambrosia Drive,child_but_age_gt_18
+34,Ambrosia Drive,Francis,Cook,25,child,single,male,Publishing copy,,No Religion,34_Ambrosia Drive,child_but_age_gt_18
+34,Ambrosia Drive,Ashleigh,Cook,24,child,single,female,Energy engineer,,Christian,34_Ambrosia Drive,child_but_age_gt_18
+34,Ambrosia Drive,Benjamin,Cook,24,child,single,male,Furniture designer,,No Religion,34_Ambrosia Drive,child_but_age_gt_18
+41,Ambrosia Drive,Rachel,Barry,21,child,single,female,University Student,,No Religion,41_Ambrosia Drive,child_but_age_gt_18
+43,Ambrosia Drive,Gemma,Jordan,23,child,single,female,Restaurant manager,,Christian,43_Ambrosia Drive,child_but_age_gt_18
+56,Ambrosia Drive,Lesley,Allen,21,child,Divorced,female,University Student,,Christian,56_Ambrosia Drive,child_but_age_gt_18
+56,Ambrosia Drive,Ricky,Allen,20,child,single,male,University Student,,Christian,56_Ambrosia Drive,child_but_age_gt_18
+1,Elliott Square,Judith,Davis,30,child,single,female,"Producer, television/film/video",,No Religion,1_Elliott Square,child_but_age_gt_18
+1,Elliott Square,Julian,Davis,25,child,single,male,Air traffic controller,,No Religion,1_Elliott Square,child_but_age_gt_18
+1,Elliott Square,Roy,Davis,21,child,single,male,University Student,,Christian,1_Elliott Square,child_but_age_gt_18
+1,Elliott Square,Beth,Davis,20,child,single,female,University Student,,Christian,1_Elliott Square,child_but_age_gt_18
+4,Elliott Square,Shaun,Lowe,34,child,single,male,"Administrator, charities/voluntary organisations",,No Religion,4_Elliott Square,child_but_age_gt_18
+10,Elliott Square,Christine,Francis-Harrison,22,child,single,female,University Student,,No Religion,10_Elliott Square,child_but_age_gt_18
+12,Elliott Square,Neil,Cook-Jennings,29,child,Divorced,male,Community development worker,,No Religion,12_Elliott Square,child_but_age_gt_18
+1,Holly Throughway,Denise,Allen,33,child,single,female,Senior tax professional/tax inspector,,No Religion,1_Holly Throughway,child_but_age_gt_18
+6,Holly Throughway,Rhys,Hall-Kerr,27,child,Divorced,male,"Education officer, museum",,Christian,6_Holly Throughway,child_but_age_gt_18
+9,Holly Throughway,Cameron,Baldwin,32,child,Divorced,male,"Designer, multimedia",,No Religion,9_Holly Throughway,child_but_age_gt_18
+1,Thistle Close,Joanne,Bell,25,child,single,female,"Editor, commissioning",,No Religion,1_Thistle Close,child_but_age_gt_18
+3,Thistle Close,George,Kerr,26,child,single,male,"Presenter, broadcasting",,Christian,3_Thistle Close,child_but_age_gt_18
+3,Thistle Close,Danny,Kerr,25,child,single,male,"Surveyor, quantity",,Christian,3_Thistle Close,child_but_age_gt_18
+3,Thistle Close,Stuart,Kerr,19,child,Divorced,male,Environmental consultant,,No Religion,3_Thistle Close,child_but_age_gt_18
+7,Thistle Close,Alan,Jackson,28,child,single,male,Unemployed,,No Religion,7_Thistle Close,child_but_age_gt_18
+7,Thistle Close,Sara,Jackson,27,child,Divorced,female,Commercial horticulturist,,No Religion,7_Thistle Close,child_but_age_gt_18
+9,Thistle Close,Edward,Akhtar,31,child,Divorced,male,Sports therapist,,No Religion,9_Thistle Close,child_but_age_gt_18
+9,Thistle Close,Charles,Akhtar,31,child,single,male,Civil Service administrator,,Christian,9_Thistle Close,child_but_age_gt_18
+9,Thistle Close,Jeremy,Akhtar,28,child,single,male,Forensic scientist,,Christian,9_Thistle Close,child_but_age_gt_18
+11,Thistle Close,Brett,Clarke,22,child,single,male,University Student,,Christian,11_Thistle Close,child_but_age_gt_18
+13,Thistle Close,Katy,Coleman,22,child,single,female,University Student,,Christian,13_Thistle Close,child_but_age_gt_18
+15,Thistle Close,Phillip,Webster,36,child,Divorced,male,"Surveyor, minerals",,Christian,15_Thistle Close,child_but_age_gt_18
+15,Thistle Close,Dean,Webster,34,child,single,male,Warehouse manager,,Christian,15_Thistle Close,child_but_age_gt_18
+3,Estuary Crescent,Lynn,Davies,22,child,single,female,University Student,,No Religion,3_Estuary Crescent,child_but_age_gt_18
+5,Estuary Crescent,Geraldine,Walker,45,child,single,female,Chief Technology Officer,,Christian,5_Estuary Crescent,child_but_age_gt_18
+5,Estuary Crescent,June,Walker,42,child,single,female,Warehouse manager,,No Religion,5_Estuary Crescent,child_but_age_gt_18
+5,Estuary Crescent,Paige,Walker,39,child,Divorced,female,Unemployed,,No Religion,5_Estuary Crescent,child_but_age_gt_18
+8,Estuary Crescent,Joanna,Humphries,30,child,single,female,Unemployed,,Christian,8_Estuary Crescent,child_but_age_gt_18
+8,Estuary Crescent,Patricia,Humphries,27,child,single,female,Insurance claims handler,,Christian,8_Estuary Crescent,child_but_age_gt_18
+8,Estuary Crescent,Stewart,Humphries,27,child,single,male,Legal secretary,,Christian,8_Estuary Crescent,child_but_age_gt_18
+14,Estuary Crescent,Gillian,Atkins,37,child,Widowed,female,"Geologist, wellsite",,No Religion,14_Estuary Crescent,child_but_age_gt_18
+14,Estuary Crescent,Lisa,Atkins,33,child,single,female,Electrical engineer,,Christian,14_Estuary Crescent,child_but_age_gt_18
+14,Estuary Crescent,Mohammed,Atkins,29,child,single,male,Medical secretary,,Christian,14_Estuary Crescent,child_but_age_gt_18
+15,Estuary Crescent,Susan,Mills,19,child,single,female,University Student,,Christian,15_Estuary Crescent,child_but_age_gt_18
+18,Estuary Crescent,Catherine,Harvey,25,child,single,female,Radio broadcast assistant,,Christian,18_Estuary Crescent,child_but_age_gt_18
+14,Atholl Crescent,Jason,Hussain,20,child,single,male,University Student,,Christian,14_Atholl Crescent,child_but_age_gt_18
+69,Gould Crescent,Georgia,Harrison,19,child,single,female,University Student,,Christian,69_Gould Crescent,child_but_age_gt_18
+76,Gould Crescent,Kerry,Taylor,38,child,single,female,Geochemist,,Christian,76_Gould Crescent,child_but_age_gt_18
+76,Gould Crescent,Cheryl,Taylor,36,child,single,female,Site engineer,,Christian,76_Gould Crescent,child_but_age_gt_18
+76,Gould Crescent,Marian,Taylor,36,child,single,female,"Psychologist, prison and probation services",,Christian,76_Gould Crescent,child_but_age_gt_18
+82,Gould Crescent,Rosie,O'Connor,23,child,single,female,Commercial/residential surveyor,,No Religion,82_Gould Crescent,child_but_age_gt_18
+83,Gould Crescent,Marc,Butler-Humphreys,19,child,Divorced,male,University Student,,Christian,83_Gould Crescent,child_but_age_gt_18
+126,Gould Crescent,Liam,Taylor,35,child,single,male,Fitness centre manager,,No Religion,126_Gould Crescent,child_but_age_gt_18
+141,Gould Crescent,Lee,Tomlinson,22,child,single,male,University Student,,No Religion,141_Gould Crescent,child_but_age_gt_18
+1,Horse Avenue,Gary,Lane,22,child,single,male,University Student,,No Religion,1_Horse Avenue,child_but_age_gt_18
+8,Horse Avenue,Alice,Evans,20,child,single,female,Environmental manager,,Christian,8_Horse Avenue,child_but_age_gt_18
+20,Horse Avenue,Paige,King,31,child,single,female,Leisure centre manager,,No Religion,20_Horse Avenue,child_but_age_gt_18
+3,Clark Crescent,Emily,Morris-Young,26,child,single,female,Public relations officer,,Christian,3_Clark Crescent,child_but_age_gt_18
+3,Clark Crescent,Hollie,Morris-Young,25,child,single,female,"Engineer, civil (contracting)",,Christian,3_Clark Crescent,child_but_age_gt_18
+3,Clark Crescent,Jasmine,Morris-Young,24,child,single,female,Acupuncturist,,No Religion,3_Clark Crescent,child_but_age_gt_18
+8,Clark Crescent,Leah,Green,21,child,single,female,University Student,,No Religion,8_Clark Crescent,child_but_age_gt_18
+9,Clark Crescent,Antony,Mellor,27,child,single,male,Emergency planning/management officer,,No Religion,9_Clark Crescent,child_but_age_gt_18
+9,Clark Crescent,Tracey,Mellor,24,child,Divorced,female,Manufacturing systems engineer,,Christian,9_Clark Crescent,child_but_age_gt_18
+9,Clark Crescent,Sally,Mellor,20,child,Divorced,female,University Student,,No Religion,9_Clark Crescent,child_but_age_gt_18
+6,Coin Walks,Jacqueline,Owen,39,child,Divorced,female,Bonds trader,,Christian,6_Coin Walks,child_but_age_gt_18
+2,Windy Drive,Natasha,Evans,31,child,single,female,"Programmer, multimedia",,No Religion,2_Windy Drive,child_but_age_gt_18
+2,Windy Drive,Rosemary,Evans,31,child,single,female,Chartered certified accountant,,No Religion,2_Windy Drive,child_but_age_gt_18
+2,Windy Drive,Brenda,Evans,28,child,Divorced,female,Financial adviser,,No Religion,2_Windy Drive,child_but_age_gt_18
+2,Windy Drive,Michael,Evans,21,child,single,male,Fast food restaurant manager,,Christian,2_Windy Drive,child_but_age_gt_18
+5,Windy Drive,David,Brown,21,child,single,male,University Student,,No Religion,5_Windy Drive,child_but_age_gt_18
+7,Windy Drive,Teresa,Brown,24,child,single,female,"Buyer, industrial",,Christian,7_Windy Drive,child_but_age_gt_18
+7,Windy Drive,Kieran,Brown,23,child,single,male,"Designer, textile",,Christian,7_Windy Drive,child_but_age_gt_18
+13,Windy Drive,Nigel,Webb,56,child,Divorced,male,Chartered legal executive (England and Wales),,No Religion,13_Windy Drive,child_but_age_gt_18
+13,Windy Drive,Glenn,Webb,54,child,Divorced,male,Fisheries officer,,No Religion,13_Windy Drive,child_but_age_gt_18
+13,Windy Drive,Janice,Webb,53,child,single,female,Advertising art director,,No Religion,13_Windy Drive,child_but_age_gt_18
+13,Windy Drive,Rebecca,Webb,50,child,single,female,Medical physicist,,No Religion,13_Windy Drive,child_but_age_gt_18
+13,Windy Drive,Diana,Webb,47,child,single,female,Tourist information centre manager,,No Religion,13_Windy Drive,child_but_age_gt_18
+13,Windy Drive,Pauline,Webb,42,child,single,female,Unemployed,,No Religion,13_Windy Drive,child_but_age_gt_18
+13,Windy Drive,Stacey,Webb,41,child,single,female,Health visitor,,No Religion,13_Windy Drive,child_but_age_gt_18
+13,Windy Drive,Lisa,Webb,39,child,single,female,Geochemist,,No Religion,13_Windy Drive,child_but_age_gt_18
+13,Windy Drive,Jasmine,Webb,37,child,single,female,Dancer,,No Religion,13_Windy Drive,child_but_age_gt_18
+13,Windy Drive,Sylvia,Webb,36,child,Divorced,female,"Doctor, general practice",,No Religion,13_Windy Drive,child_but_age_gt_18
+13,Windy Drive,Jenna,Webb,36,child,Divorced,female,Bonds trader,,No Religion,13_Windy Drive,child_but_age_gt_18
+16,Windy Drive,Gerard,Brown,27,child,single,male,Recruitment consultant,,No Religion,16_Windy Drive,child_but_age_gt_18
+16,Windy Drive,Stuart,Brown,26,child,single,male,Cartographer,,No Religion,16_Windy Drive,child_but_age_gt_18
+22,Edwards Crescent,Melissa,Wright,38,child,single,female,Unemployed,,No Religion,22_Edwards Crescent,child_but_age_gt_18
+22,Edwards Crescent,Kerry,Wright,35,child,Divorced,female,Food technologist,,Christian,22_Edwards Crescent,child_but_age_gt_18
+22,Edwards Crescent,Louis,Wright,31,child,single,male,"Engineer, agricultural",,Christian,22_Edwards Crescent,child_but_age_gt_18
+39,Edwards Crescent,Eric,Parker,22,child,single,male,University Student,,Christian,39_Edwards Crescent,child_but_age_gt_18
+40,Edwards Crescent,Gordon,Harrison,35,child,single,male,Unemployed,,Christian,40_Edwards Crescent,child_but_age_gt_18
+55,Edwards Crescent,Clifford,Bruce,26,child,single,male,Analytical chemist,,No Religion,55_Edwards Crescent,child_but_age_gt_18
+94,Edwards Crescent,Natalie,Walsh,41,child,Divorced,female,Insurance claims handler,,Christian,94_Edwards Crescent,child_but_age_gt_18
+94,Edwards Crescent,Lauren,Walsh,38,child,single,female,Community education officer,,Christian,94_Edwards Crescent,child_but_age_gt_18
+94,Edwards Crescent,Jake,Walsh,36,child,Divorced,male,Local government officer,,No Religion,94_Edwards Crescent,child_but_age_gt_18
+111,Edwards Crescent,Kimberley,Chapman,33,child,single,female,Marine scientist,,Christian,111_Edwards Crescent,child_but_age_gt_18
+147,Edwards Crescent,Gregory,Anderson,20,child,Divorced,male,University Student,,Christian,147_Edwards Crescent,child_but_age_gt_18
+147,Edwards Crescent,Carol,Anderson,20,child,single,female,University Student,,Christian,147_Edwards Crescent,child_but_age_gt_18
+164,Edwards Crescent,Gerald,Wilson,53,child,Divorced,male,Aid worker,,Christian,164_Edwards Crescent,child_but_age_gt_18
+170,Edwards Crescent,Sara,McCarthy,21,child,Divorced,female,University Student,,No Religion,170_Edwards Crescent,child_but_age_gt_18
+174,Edwards Crescent,Alice,Hutchinson,19,child,single,female,University Student,,Christian,174_Edwards Crescent,child_but_age_gt_18
+180,Edwards Crescent,Gary,Wilkinson,23,child,single,male,Barrister's clerk,,Christian,180_Edwards Crescent,child_but_age_gt_18
+180,Edwards Crescent,Kelly,Wilkinson,22,child,single,female,University Student,,No Religion,180_Edwards Crescent,child_but_age_gt_18
+8,Iris Corner,Kieran,Moore,24,child,single,male,"Engineer, maintenance",,No Religion,8_Iris Corner,child_but_age_gt_18
+5,Candlestick Avenue,Paula,Smith,19,child,single,female,University Student,,Christian,5_Candlestick Avenue,child_but_age_gt_18
+6,Candlestick Avenue,Melissa,Scott,25,child,single,female,Chief Executive Officer,,Christian,6_Candlestick Avenue,child_but_age_gt_18
+5,Inner Street,Beth,Davies,30,child,single,female,Immigration officer,,Christian,5_Inner Street,child_but_age_gt_18
+5,Inner Street,Joanne,Davies,27,child,single,female,Surgeon,,Christian,5_Inner Street,child_but_age_gt_18
+11,Snapdragon Road,Keith,Cook,31,child,single,male,Unemployed,,Christian,11_Snapdragon Road,child_but_age_gt_18
+16,Snapdragon Road,Leon,Watkins,25,child,single,male,"Engineer, automotive",,Christian,16_Snapdragon Road,child_but_age_gt_18
+17,Snapdragon Road,Anne,Lambert,23,child,single,female,"Therapist, nutritional",,No Religion,17_Snapdragon Road,child_but_age_gt_18
+16,Aquarius Road,Grace,Burton-Collins,48,child,single,female,"Nurse, children's",,No Religion,16_Aquarius Road,child_but_age_gt_18
+16,Aquarius Road,Justin,Burton-Collins,45,child,single,male,"Development worker, community",,Christian,16_Aquarius Road,child_but_age_gt_18
+16,Aquarius Road,Andrew,Burton-Collins,42,child,single,male,Hospital pharmacist,,Christian,16_Aquarius Road,child_but_age_gt_18
+16,Aquarius Road,Tracy,Burton-Collins,39,child,single,female,"Lighting technician, broadcasting/film/video",Deaf,No Religion,16_Aquarius Road,child_but_age_gt_18
+5,Zigzag Stravenue,Ronald,Turner,36,child,single,male,Market researcher,,Christian,5_Zigzag Stravenue,child_but_age_gt_18
+9,Newton Lock,Tony,Brennan,21,child,single,male,University Student,,No Religion,9_Newton Lock,child_but_age_gt_18
+18,Newton Lock,Francis,Arnold,22,child,single,male,University Student,,No Religion,18_Newton Lock,child_but_age_gt_18
+26,Newton Lock,Joanna,Johnson,23,child,single,female,Marketing executive,,Christian,26_Newton Lock,child_but_age_gt_18
+32,Newton Lock,Anne,Martin,32,child,Widowed,female,Trading standards officer,,No Religion,32_Newton Lock,child_but_age_gt_18
+1,Carter Institute,Jodie,Read,34,child,single,female,Translator,,Christian,1_Carter Institute,child_but_age_gt_18
+1,Carter Institute,Damien,Faulkner-Read,32,child,single,male,Metallurgist,,Christian,1_Carter Institute,child_but_age_gt_18
+1,Taylor Stables,Tracy,Humphries,40,child,single,female,"Psychologist, occupational",,Christian,1_Taylor Stables,child_but_age_gt_18
+1,Gwent Castle,Dylan,Walker,23,child,Divorced,male,"Engineer, petroleum",,No Religion,1_Gwent Castle,child_but_age_gt_18
+1,Heart Inn,Alexandra,Lawrence,24,child,single,female,Estate manager/land agent,,Christian,1_Heart Inn,child_but_age_gt_18
+1,Heart Inn,Shirley,Lawrence,20,child,single,female,University Student,,Christian,1_Heart Inn,child_but_age_gt_18
+1,Heart Inn,Albert,Lawrence,19,child,single,male,University Student,,Christian,1_Heart Inn,child_but_age_gt_18
+1,Wilson Farmhouse,Georgina,Hawkins,28,child,Divorced,female,"Psychologist, educational",,Christian,1_Wilson Farmhouse,child_but_age_gt_18
+1,Wilson Farmhouse,Derek,Hawkins,25,child,single,male,Fine artist,,Christian,1_Wilson Farmhouse,child_but_age_gt_18
+1,Wilson Farmhouse,Josephine,Smith-Hawkins,21,child,single,female,University Student,,Christian,1_Wilson Farmhouse,child_but_age_gt_18
+1,Wilson Farmhouse,Frank,Smith-Hawkins,21,child,single,male,University Student,,No Religion,1_Wilson Farmhouse,child_but_age_gt_18
+1,Brick Inn,Jonathan,Carr,19,child,Divorced,male,University Student,,No Religion,1_Brick Inn,child_but_age_gt_18
+1,James Haven,Mark,Knowles,25,child,single,male,Careers adviser,,Christian,1_James Haven,child_but_age_gt_18
+1,James Haven,Kenneth,Knowles,24,child,single,male,Health service manager,,Christian,1_James Haven,child_but_age_gt_18
+1,Ebor Rocks,Andrea,Gibson,33,child,single,female,Community arts worker,,No Religion,1_Ebor Rocks,child_but_age_gt_18
+1,Ebor Rocks,Anthony,Gibson,27,child,Widowed,male,Research scientist (physical sciences),,Christian,1_Ebor Rocks,child_but_age_gt_18
+1,Ebor Rocks,Victoria,Gibson,23,child,single,female,Immigration officer,,Christian,1_Ebor Rocks,child_but_age_gt_18
+1,Ebor Rocks,Lewis,Gibson,21,child,Divorced,male,University Student,,Christian,1_Ebor Rocks,child_but_age_gt_18
